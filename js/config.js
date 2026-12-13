@@ -1,17 +1,13 @@
-/* ==========================================================
-   TEAM INFO: edit this file to put your details everywhere.
-   Any element with data-team="key" shows the matching value.
-   ========================================================== */
+/* Team facts used across every page. */
 window.TEAM = {
-  name: "Icee Penguinz",
+  name: "ICEE PENGUINZ",
   number: "37353",
-  city: "Frisco, Texas",
+  city: "Frisco, TX",
+  region: "Frisco, Texas",
   rookieYear: "2026",
   season: "2026–27",
-  game: "Season Game",
   tagline: "Student-built robots. Real-world engineering. Community impact.",
   email: "flliceepenguinz@gmail.com",
-  instagram: "https://instagram.com/",
-  youtube: "https://youtube.com/",
-  facebook: "https://facebook.com/",
+  zelle: "flliceepenguinz@gmail.com",
+  zelleName: "ICEE PENGUINZ ROBOTICS",
 };
