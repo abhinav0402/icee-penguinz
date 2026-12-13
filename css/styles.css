@@ -516,3 +516,19 @@ body.no-scroll { overflow: hidden; }
 .spec-card:hover { box-shadow: var(--glow); border-color: rgba(127,216,255,.5); }
 .spec-label { display: block; font-family: var(--font-mono); font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ice); margin-bottom: 10px; }
 .spec-card p { margin: 0; color: rgba(255,255,255,.88); font-size: 1.02rem; }
+
+/* ---------- Donate (Zelle) ---------- */
+.donate-steps { counter-reset: d; list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 12px; }
+.donate-steps li { counter-increment: d; position: relative; padding-left: 44px; min-height: 30px; padding-top: 3px; }
+.donate-steps li::before {
+  content: counter(d); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--navy); color: var(--ice);
+  font-family: var(--font-mono); font-size: .85rem;
+}
+.donate-card {
+  position: relative; justify-self: center; width: 100%; max-width: 360px;
+  background: var(--navy); border: var(--border-dk); border-radius: calc(var(--radius) + 6px); padding: 18px;
+  box-shadow: var(--glow);
+}
+.donate-card img { width: 100%; height: auto; border-radius: var(--radius); background: #fff; }
+.cta-band .eyebrow { color: var(--ice); }
