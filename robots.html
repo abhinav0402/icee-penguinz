@@ -51,7 +51,30 @@
       </div>
     </section>
 
-    <section class="section section--light" style="padding-top:0;background:var(--white)">
+    <section class="section section--dark blueprint" id="angles">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">// Robot views</span>
+          <h2>Our first robot, from every angle.</h2>
+          <p>goBILDA Starter Bot · Season <span data-team="season">2026–27</span> · built and programmed by students.</p>
+        </div>
+        <div class="angles reveal" data-angles>
+          <div class="angles-tabs" role="tablist" aria-label="Robot views">
+            <button type="button" role="tab" id="angle-tab-iso" aria-controls="angle-stage" aria-selected="true" tabindex="0" data-src="assets/img/robot/iso.jpg" data-alt="Three-quarter view of our goBILDA Starter Bot" data-caption="The whole robot: drivetrain, intake and shooter tower.">[ 3/4 view ]</button>
+            <button type="button" role="tab" id="angle-tab-top" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/top.jpg" data-alt="Top view of our goBILDA Starter Bot" data-caption="From above: a drive motor on each corner and the intake rollers across one end.">[ Top ]</button>
+            <button type="button" role="tab" id="angle-tab-side" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/side.jpg" data-alt="Side view of our goBILDA Starter Bot" data-caption="Side view of the chassis, shooter tower and wheels.">[ Side ]</button>
+            <button type="button" role="tab" id="angle-tab-front" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/front.jpg" data-alt="Front view of our goBILDA Starter Bot showing the intake" data-caption="The intake rollers that pick up the ball.">[ Front intake ]</button>
+          </div>
+          <div class="angles-stage brackets" id="angle-stage" role="tabpanel" aria-labelledby="angle-tab-iso">
+            <img src="assets/img/robot/iso.jpg" alt="Three-quarter view of our goBILDA Starter Bot" width="1200" height="750">
+            <span class="angles-hud">VIEW · <b>3/4 VIEW</b></span>
+          </div>
+          <p class="angles-caption" aria-live="polite">The whole robot: drivetrain, intake and shooter tower.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light" style="padding-top:clamp(48px,7vw,80px);background:var(--white)">
       <div class="container">
         <div class="cta-band blueprint reveal">
           <span class="eyebrow">// Want to see it live?</span>

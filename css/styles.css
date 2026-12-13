@@ -532,3 +532,33 @@ body.no-scroll { overflow: hidden; }
 }
 .donate-card img { width: 100%; height: auto; border-radius: var(--radius); background: #fff; }
 .cta-band .eyebrow { color: var(--ice); }
+
+/* ---------- Robot angle viewer ---------- */
+.angles { display: grid; gap: 16px; }
+.angles-stage {
+  position: relative; background: #ECECEC; border-radius: var(--radius); overflow: hidden;
+  aspect-ratio: 16 / 10; box-shadow: var(--glow); border: 1px solid rgba(127,216,255,.35);
+}
+.angles-stage img { width: 100%; height: 100%; object-fit: contain; display: block; transition: opacity .25s ease; }
+.angles-stage img.is-fading { opacity: 0; }
+.angles-hud {
+  position: absolute; left: 14px; top: 12px; font-family: var(--font-mono); font-size: .72rem; letter-spacing: .12em;
+  color: var(--navy); background: rgba(255,255,255,.75); padding: 4px 8px; border-radius: 4px;
+}
+.angles-caption { margin: 0; color: var(--slate-dk); min-height: 1.6em; }
+.angles-tabs { display: flex; flex-wrap: wrap; gap: 10px; }
+.angles-tabs button {
+  font-family: var(--font-mono); font-size: .8rem; letter-spacing: .1em; text-transform: uppercase;
+  padding: 12px 18px; min-height: 44px; border-radius: 4px; cursor: pointer;
+  background: transparent; color: var(--ice-white); border: 1px solid rgba(205,239,255,.35);
+  transition: background .2s, color .2s, border-color .2s;
+}
+.angles-tabs button:hover { border-color: var(--ice); color: var(--ice); }
+.angles-tabs button[aria-selected="true"] { background: var(--ice); color: var(--navy); border-color: var(--ice); }
+.angles-tabs button:focus-visible { outline: 2px solid var(--ice); outline-offset: 3px; }
+@media (max-width: 639px) {
+  .angles-tabs { display: grid; grid-template-columns: 1fr 1fr; }
+  .angles-tabs button { padding: 12px 8px; font-size: .72rem; }
+}
+@media (prefers-reduced-motion: reduce) { .angles-stage img { transition: none; } }
+.angles-stage { max-height: min(64vh, 620px); width: 100%; }

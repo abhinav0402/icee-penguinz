@@ -274,3 +274,35 @@
     });
   }
 })();
+
+/* ---------- Robot angle viewer ---------- */
+document.querySelectorAll("[data-angles]").forEach((root) => {
+  const tabs = [...root.querySelectorAll('[role="tab"]')];
+  const stage = root.querySelector('[role="tabpanel"]');
+  const img = stage.querySelector("img");
+  const hud = stage.querySelector(".angles-hud b");
+  const caption = root.querySelector(".angles-caption");
+  tabs.forEach((t) => { const pre = new Image(); pre.src = t.dataset.src; });
+  const select = (tab, focus) => {
+    tabs.forEach((t) => { const on = t === tab; t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1; });
+    stage.setAttribute("aria-labelledby", tab.id);
+    if (focus) tab.focus();
+    if (img.getAttribute("src") === tab.dataset.src) return;
+    img.classList.add("is-fading");
+    setTimeout(() => {
+      img.src = tab.dataset.src; img.alt = tab.dataset.alt;
+      hud.textContent = tab.textContent.replace(/[\[\]]/g, "").trim().toUpperCase();
+      caption.textContent = tab.dataset.caption;
+      img.classList.remove("is-fading");
+    }, 180);
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => select(t));
+    t.addEventListener("keydown", (e) => {
+      const k = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+      if (k) { e.preventDefault(); select(tabs[(i + k + tabs.length) % tabs.length], true); }
+      else if (e.key === "Home") { e.preventDefault(); select(tabs[0], true); }
+      else if (e.key === "End") { e.preventDefault(); select(tabs[tabs.length - 1], true); }
+    });
+  });
+});
