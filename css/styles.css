@@ -253,6 +253,31 @@ body.no-scroll { overflow: hidden; }
     margin: 0;
   }
 }
+@media (min-width: 1200px) {
+  .hero-right { position: relative; z-index: 4; }
+  .hero-left, .hero-title { position: relative; z-index: 2; }
+  .hero-stage {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    grid-column: auto;
+    grid-row: auto;
+  }
+  .hero-robot {
+    position: absolute;
+    width: min(860px, 58vw);
+    height: auto;
+    max-width: none;
+    max-height: none;
+    left: max(30%, 440px);
+    top: 272px;
+    bottom: auto;
+    transform: none;
+    margin: 0;
+    pointer-events: none;
+  }
+}
 .about { position: relative; z-index: 1; }
 
 /* ---------- About / stats ---------- */
