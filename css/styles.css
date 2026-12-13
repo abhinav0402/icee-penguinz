@@ -562,3 +562,30 @@ body.no-scroll { overflow: hidden; }
 }
 @media (prefers-reduced-motion: reduce) { .angles-stage img { transition: none; } }
 .angles-stage { max-height: min(64vh, 620px); width: 100%; }
+
+/* ---------- Recent events: alternating photo / text rows ---------- */
+.events-zz { padding-bottom: 0; }
+.zigzag { border-top: 1px solid rgba(127,216,255,.15); }
+.zz-row { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid rgba(127,216,255,.15); }
+.zz-text {
+  padding: clamp(36px, 5vw, 72px) clamp(24px, 6vw, 96px);
+  display: flex; flex-direction: column; justify-content: center; max-width: 640px; justify-self: end; width: 100%;
+}
+.zz-flip .zz-text { order: 2; justify-self: start; }
+.zz-flip .zz-media { order: 1; }
+.zz-text h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); margin: 8px 0 12px; }
+.zz-text p { color: var(--slate-dk); margin: 0; }
+.zz-media.ph { aspect-ratio: auto; min-height: clamp(280px, 32vw, 460px); height: 100%; border-radius: 0; }
+.zz-sub { margin: 22px 0 10px; font-family: var(--font-mono); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ice); }
+.collected { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.collected li {
+  font-size: .85rem; padding: 6px 12px; border-radius: 999px;
+  background: rgba(127,216,255,.1); border: 1px solid rgba(127,216,255,.3); color: var(--frost);
+}
+@media (max-width: 767px) {
+  .zz-row { grid-template-columns: 1fr; }
+  .zz-row .zz-media, .zz-flip .zz-media { order: 1; min-height: 0; aspect-ratio: 16 / 10; }
+  .zz-row .zz-text, .zz-flip .zz-text { order: 2; max-width: none; padding: 28px 20px 36px; }
+}
+.ph.has-photo > img[src*="fundraiser"] { object-position: center 20%; }
+.ph.has-photo > img[src*="e-waste"] { object-position: center 62%; }
