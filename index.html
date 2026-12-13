@@ -1,195 +1,254 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Icee Penguinz | FTC Robotics Team</title>
-  <meta name="description" content="Student-led FIRST Tech Challenge robotics team. Engineering, competition and community outreach.">
-  <meta property="og:title" content="FTC Robotics Team">
-  <meta property="og:description" content="Student-built robots. Real-world engineering. Community impact.">
-  <meta name="theme-color" content="#0A1628">
+  <title>ICEE PENGUINZ | FTC Team #37353</title>
+  <meta name="description" content="ICEE PENGUINZ is a student-led non-profit FIRST Tech Challenge team in Frisco, Texas. Rookie season 2026–27.">
+  <meta property="og:title" content="ICEE PENGUINZ | FTC Team #37353">
+  <meta property="og:description" content="Student-led non-profit FTC robotics team in Frisco, Texas. Engineering, competition, and community outreach.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#F7F7F7">
   <link rel="icon" href="assets/penguin.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <div id="site-header"></div>
-
   <main id="main">
-    <!-- HERO -->
-    <section class="hero blueprint">
-      <div class="container hero-grid">
-        <div>
-          <span class="eyebrow">FTC Team #<span data-team="number">37353</span> · <span data-team="city">Frisco, Texas</span></span>
-          <h1><span data-team="name">Icee Penguinz</span><br><span class="accent">Robotics</span></h1>
-          <div class="pill"><span class="dot"></span>Season <span data-team="season">2026–27</span></div>
-          <p class="tagline" data-team="tagline">Student-built robots. Real-world engineering. Community impact.</p>
+
+    <section class="band hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-right">
+          <p class="fine">Connecting student engineering, robotics, and community outreach into one coordinated FTC program. Designed in Frisco for precision, learning, and a first season on the field.</p>
           <div class="btn-row">
-            <a class="btn btn-primary" href="about.html">Meet the Team</a>
-            <a class="btn btn-outline" href="robots.html">See the Robot →</a>
+            <a class="btn" href="robots.html">[ See our robot ]</a>
+            <a class="btn" href="#donate">[ Support the team ]</a>
           </div>
         </div>
-
-        <div class="hero-visual" aria-hidden="true">
-          <div class="ring r2"></div>
-          <div class="ring"></div>
-          <!-- Team mascot: big penguin -->
-          <svg class="mascot" viewBox="0 0 200 200" stroke-linejoin="round">
-            <ellipse cx="100" cy="184" rx="52" ry="6" fill="#7FD8FF" opacity=".15"/>
-            <!-- flippers -->
-            <path d="M54 90 Q20 118 32 152 Q46 134 60 120 Z" fill="#0F213D" stroke="#7FD8FF" stroke-width="2"/>
-            <path d="M146 90 Q180 118 168 152 Q154 134 140 120 Z" fill="#0F213D" stroke="#7FD8FF" stroke-width="2"/>
-            <!-- body -->
-            <ellipse cx="100" cy="106" rx="52" ry="72" fill="#0F213D" stroke="#7FD8FF" stroke-width="2.2"/>
-            <!-- belly + face -->
-            <ellipse cx="100" cy="124" rx="35" ry="50" fill="#FFFFFF"/>
-            <circle cx="86" cy="72" r="20" fill="#FFFFFF"/>
-            <circle cx="114" cy="72" r="20" fill="#FFFFFF"/>
-            <!-- tech lines on belly -->
-            <path d="M84 140 H94 L98 146 H116" fill="none" stroke="#7FD8FF" stroke-width="1.4" opacity=".6"/>
-            <circle cx="84" cy="140" r="2" fill="#7FD8FF" opacity=".7"/><circle cx="116" cy="146" r="2" fill="#7FD8FF" opacity=".7"/>
-            <!-- eyes -->
-            <circle cx="87" cy="70" r="6.5" fill="#0A1628"/><circle cx="113" cy="70" r="6.5" fill="#0A1628"/>
-            <circle cx="89.5" cy="67.5" r="2.2" fill="#FFFFFF"/><circle cx="115.5" cy="67.5" r="2.2" fill="#FFFFFF"/>
-            <!-- cheeks -->
-            <ellipse cx="74" cy="84" rx="6" ry="3.5" fill="#7FD8FF" opacity=".35"/>
-            <ellipse cx="126" cy="84" rx="6" ry="3.5" fill="#7FD8FF" opacity=".35"/>
-            <!-- beak -->
-            <path d="M91 82 Q100 77 109 82 L100 94 Z" fill="#7FD8FF"/>
-            <!-- scarf -->
-            <path d="M58 100 Q100 116 142 100 L143 111 Q100 128 57 111 Z" fill="#7FD8FF"/>
-            <path d="M120 112 L132 140 L121 137 L116 116 Z" fill="#7FD8FF"/>
-            <path d="M70 106 Q100 118 130 106" fill="none" stroke="#0A1628" stroke-width="1" opacity=".35"/>
-            <!-- feet -->
-            <ellipse cx="81" cy="178" rx="15" ry="6.5" fill="#7FD8FF"/>
-            <ellipse cx="119" cy="178" rx="15" ry="6.5" fill="#7FD8FF"/>
-          </svg>
-          <span class="hud-label" style="top:10%;left:0">TEAM · #<span data-team="number">37353</span></span>
-          <span class="hud-label" style="top:24%;right:0">ROOKIE · <span data-team="season">2026–27</span></span>
-          <span class="hud-label" style="bottom:10%;left:6%">MASCOT · ICEE</span>
+        <div class="hero-left">
+          <p class="label hero-kicker">[ FTC Team #37353 · Non-profit · Frisco, TX ]</p>
+          <p class="hero-lines">Student-built robots.<br>Community-built impact.</p>
+        </div>
+        <h1 class="hero-title" id="hero-title">Engineering a rookie season. Connecting every student in one coordinated flow.</h1>
+        <div class="hero-stage">
+          <img class="hero-robot" src="assets/robot/robot-iso.png" width="1500" height="1091" alt="Three-quarter view of the ICEE PENGUINZ goBILDA competition robot">
         </div>
       </div>
     </section>
 
-    <!-- STATS -->
-    <section class="section--mid" style="padding: clamp(32px,5vw,56px) 0">
-      <div class="container">
-        <div class="stats">
-          <div class="stat"><span class="stat-num">1st</span><span class="stat-label">Season: we're a rookie team</span></div>
-          <div class="stat"><span class="stat-num" data-count="10">10</span><span class="stat-label">Team members</span></div>
-          <div class="stat"><span class="stat-num" data-count="4">4</span><span class="stat-label">Subteams: code, build, CAD, outreach</span></div>
-          <div class="stat"><span class="stat-num">#37353</span><span class="stat-label">Our FTC team number</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WHO WE ARE -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">// 01 — Who we are</span>
-          <h2>A student-led team building more than robots.</h2>
-          <p class="lead">We're a FIRST Tech Challenge team of students who design, build and program competition robots, and share STEM with our community. Students make the decisions; mentors guide.</p>
-          <div class="btn-row" style="gap:24px">
-            <a class="link-arrow" href="about.html">Our story →</a>
-            <a class="link-arrow" href="ftc.html">What is FTC? →</a>
+    <section class="band band-dark about" id="about">
+      <div class="wrap">
+        <div class="about-main">
+          <p class="label">[ About Icee Penguinz ]</p>
+          <div class="about-copy">
+            <h2 class="display">We connect student engineers, precise building, and community outreach into one rookie FTC team.</h2>
+            <div class="about-actions">
+              <p class="fine">Ten students in Frisco, Texas founded a non-profit robotics team in September 2026. Students make the decisions. Mentors coach. This is our first season — and we already placed 5th at our first qualifier.</p>
+              <a class="btn btn-light" href="about.html">[ About us ]</a>
+            </div>
+          </div>
+          <a class="about-photo" href="about.html">
+            <img src="assets/img/competition.jpg" alt="ICEE PENGUINZ at the December 2026 qualifier">
+          </a>
+          <div class="stats">
+            <div class="stat"><b>5th</b><span>First qualifier</span><small>December 2026. Higher than most rookie teams.</small></div>
+            <div class="stat"><b>$550</b><span>Fundraiser raised</span><small>Parts, fees, and outreach for a first season.</small></div>
+            <div class="stat"><b>4</b><span>FLL teams mentored</span><small>Weekly sessions with younger students.</small></div>
+            <div class="stat"><b>10</b><span>Student engineers</span><small>Build, code, CAD, outreach, and strategy.</small></div>
           </div>
         </div>
-        <div class="grid grid-4">
-          <article class="card brackets reveal">
-            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
-            <h3>Engineering</h3>
-            <p>CAD, machining, wiring and code. We design every part of the robot ourselves.</p>
-          </article>
-          <article class="card brackets reveal">
-            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.6c2.6.2 4.6 2 5.4 5.4"/></svg></div>
-            <h3>Student-led</h3>
-            <p>Students run the build, code, business and outreach. Mentors coach and support.</p>
-          </article>
-          <article class="card brackets reveal">
-            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></div>
-            <h3>Outreach</h3>
-            <p>We mentor younger teams and run STEM demos and workshops across our region.</p>
-          </article>
-          <article class="card brackets reveal">
-            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg></div>
-            <h3>Competition</h3>
-            <p>We placed 5th at our first qualifier in December 2026, higher than most rookie teams.</p>
-          </article>
+      </div>
+    </section>
+
+    <section class="band" id="subteams">
+      <div class="wrap">
+        <div class="intro">
+          <p class="label">[ Core subteams ]</p>
+          <h2 class="display">Engineering capabilities that connect every system</h2>
+          <div class="intro-side">
+            <p class="fine">Four subteams. One robot. Select a discipline to see how the work fits together.</p>
+          </div>
+        </div>
+        <div class="switcher" data-switcher>
+          <div class="switch-list" role="tablist" aria-label="Subteams">
+            <button class="switch-btn" type="button" role="tab" aria-selected="true" data-title="Build" data-copy="We assemble the goBILDA structure, mount motors, and wire the robot. Every bracket on the starter bot is student-built." data-img="assets/robot/robot-side.png" data-alt="Side profile of the competition robot" data-fit="contain">[01] &nbsp; Build</button>
+            <button class="switch-btn" type="button" role="tab" aria-selected="false" data-title="Code" data-copy="We program autonomous and driver-controlled routines so the robot can shoot, drive, and park — including the first 30 seconds with no remote." data-img="assets/img/coding-floor.jpg" data-alt="Students working on robot code" data-fit="cover">[02] &nbsp; Code</button>
+            <button class="switch-btn" type="button" role="tab" aria-selected="false" data-title="CAD" data-copy="Subsystems start as models. We place the intake, shooter, and drivetrain in CAD before metal goes on the robot." data-img="assets/robot/robot-top.png" data-alt="Top blueprint view of the robot" data-fit="contain">[03] &nbsp; CAD</button>
+            <button class="switch-btn" type="button" role="tab" aria-selected="false" data-title="Outreach &amp; strategy" data-copy="We scout alliances, plan matches, mentor four FLL teams, and run the fundraisers that keep a rookie program on the field." data-img="assets/img/fll-mentoring.jpg" data-alt="Mentoring younger FLL students" data-fit="cover">[04] &nbsp; Outreach &amp; strategy</button>
+          </div>
+          <div class="switch-stage" data-switch-stage>
+            <img data-switch-img src="assets/robot/robot-side.png" alt="Side profile of the competition robot">
+          </div>
+          <div class="switch-copy" role="tabpanel">
+            <h3 data-switch-title>Build</h3>
+            <p class="fine" data-switch-copy>We assemble the goBILDA structure, mount motors, and wire the robot. Every bracket on the starter bot is student-built.</p>
+            <a class="btn" href="about.html">[ Meet the team ]</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- FEATURE CARDS -->
-    <section class="section section--light">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">// 02 — Explore</span>
-          <h2>See what we build and who we reach.</h2>
+    <section class="band" id="robot">
+      <div class="wrap">
+        <div class="intro">
+          <p class="label">[ Engineering excellence ]</p>
+          <h2 class="display">Precision engineering that brings intelligence, performance, and reliability into every motion.</h2>
+          <div class="intro-side">
+            <p class="label">Engineered for precision</p>
+            <p class="fine">A goBILDA starter bot, customized by students: mecanum drive, intake, shooter, and an autonomous that scores and parks.</p>
+            <a class="btn" href="robots.html" style="margin-top:8px">[ Explore the robot ]</a>
+          </div>
         </div>
-        <div class="grid grid-2">
-          <article class="card feature-card reveal">
-            <div class="ph" data-photo="assets/img/robot-build.jpg" data-alt="Team members building the robot"><span>Robot photo</span></div>
-            <div class="body">
-              <span class="tag">Season <span data-team="season">2026–27</span></span>
-              <h3>Our First Robot</h3>
-              <p>Our rookie-season robot: how we designed it, what it can do, and what we learned.</p>
-              <a class="link-arrow" href="robots.html">Meet our robot →</a>
+        <div class="engineer-grid">
+          <div class="engineer-visual">
+            <img src="assets/robot/robot-side.png" width="1500" height="1023" alt="Side profile of the ICEE PENGUINZ robot">
+          </div>
+          <div class="engineer-copy">
+            <div class="top-view">
+              <img src="assets/robot/robot-top.png" width="1500" height="1486" alt="Top blueprint view of the robot">
+              <span class="label">[ Top blueprint ]</span>
             </div>
-          </article>
-          <article class="card feature-card reveal">
-            <div class="ph" data-photo="assets/img/fundraiser.jpg" data-alt="Team members at our fundraiser"><span>Outreach photo</span></div>
-            <div class="body">
-              <span class="tag">Community</span>
-              <h3>Outreach</h3>
-              <p>Mentoring younger teams, STEM demos at schools, and workshops for our community.</p>
-              <a class="link-arrow" href="outreach.html">See our impact →</a>
-            </div>
-          </article>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <!-- NEWS -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">// 03 — Season updates</span>
-          <h2>Latest news</h2>
-        </div>
-        <div class="grid grid-3">
-          <article class="card event reveal">
-            <div class="ph" data-photo="assets/img/competition.jpg" data-alt="Team members at our first qualifier"><span>Photo</span></div>
-            <div class="body">
-              <span class="date">Dec 2026</span>
-              <h3>5th place at our first qualifier</h3>
-              <p>In our first-ever qualifier, we placed 5th, higher than most rookie teams.</p>
-            </div>
-          </article>
-          <article class="card event reveal">
-            <div class="ph" data-photo="assets/img/coding-floor.jpg" data-alt="Team members working on the robot"><span>Photo</span></div>
-            <div class="body">
-              <span class="date">Nov 2026</span>
-              <h3>Our first robot is ready</h3>
-              <p>After building and coding since September, our rookie robot was ready to compete.</p>
-            </div>
-          </article>
-          <article class="card event reveal">
-            <div class="ph" data-photo="assets/img/team-group.jpg" data-alt="The Icee Penguinz team"><span>Photo</span></div>
-            <div class="body">
-              <span class="date">Sep 2026</span>
-              <h3>Icee Penguinz is here</h3>
-              <p>We're FTC Team #37353, a brand-new rookie team founded this September.</p>
-            </div>
-          </article>
+        <div class="specs">
+          <article class="spec"><p class="code">[ IPZ - DRV ]</p><h3>Drivetrain</h3><p>Four goBILDA Series 5 motors with mecanum wheels, so the robot can drive in every direction.</p></article>
+          <article class="spec"><p class="code">[ IPZ - INT ]</p><h3>Intake</h3><p>An intake motor collects the ball. Windmill motors pass it on to the shooter.</p></article>
+          <article class="spec"><p class="code">[ IPZ - SHT ]</p><h3>Scoring</h3><p>A motor and wheel shoot the ball into the hoop.</p></article>
+          <article class="spec"><p class="code">[ IPZ - AUT ]</p><h3>Autonomous</h3><p>Start at the wall, shoot, then park and leave space for our alliance partner.</p></article>
         </div>
       </div>
     </section>
 
+    <section class="band band-dark" id="season">
+      <div class="wrap">
+        <div class="intro">
+          <p class="label">[ Our approach ]</p>
+          <h2 class="display">From a new team to a coordinated robot, in one rookie season.</h2>
+          <div class="intro-side"><p class="fine">Four steps from kickoff to our first qualifier. The active step is on the card.</p></div>
+        </div>
+        <div class="process-layout" data-switcher>
+          <div class="switch-list" role="tablist" aria-label="Season process">
+            <button class="switch-btn" type="button" role="tab" aria-selected="false" data-title="Kickoff" data-step="Step / 01" data-stat="Sep" data-note="Team founded · 2026" data-img="assets/img/team-group.jpg" data-alt="The ICEE PENGUINZ team" data-fit="cover"><span>[01] &nbsp; Kickoff</span><span class="more">Ten students became FTC Team #37353 as the season game was revealed. We studied the rules and chose what to build first.</span></button>
+            <button class="switch-btn" type="button" role="tab" aria-selected="false" data-title="CAD &amp; prototype" data-step="Step / 02" data-stat="CAD" data-note="Sep – Oct 2026" data-img="assets/img/building-room.jpg" data-alt="Prototype work on the robot" data-fit="cover"><span>[02] &nbsp; CAD &amp; prototype</span><span class="more">We modeled mechanisms and tested how a ball moves from the intake to the shooter before committing to a full build.</span></button>
+            <button class="switch-btn" type="button" role="tab" aria-selected="false" data-title="Build &amp; code" data-step="Step / 03" data-stat="Bot" data-note="Oct – Nov 2026" data-img="assets/img/robot-build.jpg" data-alt="Students building the robot" data-fit="cover"><span>[03] &nbsp; Build &amp; code</span><span class="more">The starter bot came together: mecanum drive, intake, shooter, wiring, and the autonomous routine.</span></button>
+            <button class="switch-btn" type="button" role="tab" aria-selected="true" data-title="Compete" data-step="Step / 04" data-stat="5th" data-note="First qualifier · Dec 2026" data-img="assets/img/competition.jpg" data-alt="The team at the December 2026 qualifier" data-fit="cover"><span>[04] &nbsp; Compete</span><span class="more">Our first qualifier. We placed 5th — higher than most rookie teams — and left with a list of what to improve next.</span></button>
+          </div>
+          <aside class="telemetry">
+            <header><span data-switch-title>Compete</span><span data-switch-step>Step / 04</span></header>
+            <img data-switch-img class="is-cover" src="assets/img/competition.jpg" alt="The team at the December 2026 qualifier">
+            <div class="telemetry-stat"><b data-switch-stat>5th</b><span data-switch-note>First qualifier · Dec 2026</span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="outreach">
+      <div class="wrap">
+        <div class="intro">
+          <p class="label">[ Outreach &amp; community ]</p>
+          <h2 class="display">Programs that carry engineering past our own robot.</h2>
+          <div class="intro-side"><p class="fine">Mentoring, demos, and fundraisers. The third program is the one that keeps the season funded.</p></div>
+        </div>
+        <div class="programs">
+          <a class="program" href="outreach.html#fll">
+            <img src="assets/img/fll-mentoring.jpg" alt="Mentoring an FLL team">
+            <div class="body"><p class="label">[ Out - 01 ]</p><h3>FLL mentoring</h3></div>
+          </a>
+          <a class="program" href="outreach.html#demos">
+            <img src="assets/img/team-group.jpg" alt="The team together before a community demo">
+            <div class="body"><p class="label">[ Out - 02 ]</p><h3>STEM demos</h3></div>
+          </a>
+          <a class="program is-invert" href="outreach.html#fundraiser">
+            <img src="assets/img/fundraiser.jpg" alt="Team members at the fundraiser">
+            <div class="body"><p class="label">[ Out - 03 ]</p><h3>Community fundraisers</h3></div>
+          </a>
+          <div class="program-aside">
+            <ol class="mini-list">
+              <li>[01] &nbsp; Mentoring</li>
+              <li>[02] &nbsp; Demos</li>
+              <li>[03] &nbsp; Fundraisers</li>
+            </ol>
+            <p class="fine">Four FLL teams. School and community demos. $550 raised for a rookie build.</p>
+            <a class="btn" href="outreach.html">[ See outreach ]</a>
+          </div>
+        </div>
+        <div class="milestones" aria-label="Latest milestones">
+          <a class="milestone" href="robots.html"><time>Dec 2026</time><span>5th at our first qualifier</span><span>→</span></a>
+          <a class="milestone" href="robots.html"><time>Nov 2026</time><span>Rookie robot ready to compete</span><span>→</span></a>
+          <a class="milestone" href="outreach.html#fll"><time>Oct 2026</time><span>FLL mentoring kickoff · 4 teams</span><span>→</span></a>
+          <a class="milestone" href="about.html"><time>Sep 2026</time><span>Team founded · FTC #37353</span><span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="donate">
+      <div class="wrap">
+        <div class="intro">
+          <p class="label">[ Get in touch ]</p>
+          <h2 class="display">Let’s connect your support with the future of a rookie team.</h2>
+          <div class="intro-side"><p class="fine">Donations buy parts, competition fees, and outreach. On a phone, copy the Zelle email instead of scanning a code on your own screen.</p></div>
+        </div>
+        <div class="contact-grid">
+          <div class="donate-col">
+            <img class="donate-robot" src="assets/robot/robot-front.png" width="1500" height="951" alt="Front intake view of the robot">
+            <div class="zelle">
+              <p class="label">[ Non-profit · Zelle ]</p>
+              <h3 data-team="zelleName">ICEE PENGUINZ ROBOTICS</h3>
+              <p class="zelle-email" data-team="zelle">flliceepenguinz@gmail.com</p>
+              <button class="btn" type="button" data-copy="zelle">[ Copy Zelle email ]</button>
+              <p class="fine" data-copy-live role="status"></p>
+              <img class="qr" src="assets/img/zelle-qr.png" width="393" height="506" alt="Zelle QR code for ICEE PENGUINZ ROBOTICS">
+              <p class="fine">Open your bank’s Zelle, paste the email, and confirm the name says ICEE PENGUINZ ROBOTICS before you send.</p>
+            </div>
+          </div>
+          <form class="panel" id="contact-form" method="post" novalidate>
+            <h3>Start a conversation</h3>
+            <div class="form-row">
+              <div class="field">
+                <label for="first">First name</label>
+                <input id="first" name="first" type="text" autocomplete="given-name" required>
+                <p class="error">Enter your first name.</p>
+              </div>
+              <div class="field">
+                <label for="last">Last name</label>
+                <input id="last" name="last" type="text" autocomplete="family-name">
+              </div>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+              <p class="error">Enter a valid email.</p>
+            </div>
+            <div class="field">
+              <label for="topic">Topic</label>
+              <select id="topic" name="topic">
+                <option>General question</option>
+                <option>Sponsorship</option>
+                <option>Donation</option>
+                <option>Outreach / event invite</option>
+                <option>Joining the team</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required placeholder="Tell us about your question, gift, or event…"></textarea>
+              <p class="error">Write a message.</p>
+            </div>
+            <button class="btn" type="submit">[ Send message ]</button>
+            <p class="fine" id="form-status" role="status" style="margin-top:12px"></p>
+            <div class="fallback" id="form-fallback" hidden>
+              <p class="fine">Email app didn’t open? Copy this and send it to <a href="mailto:flliceepenguinz@gmail.com">flliceepenguinz@gmail.com</a>.</p>
+              <pre id="form-preview"></pre>
+              <button class="btn" type="button" id="copy-message">[ Copy message ]</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
-
   <div id="site-footer"></div>
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
