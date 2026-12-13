@@ -10,9 +10,20 @@
     { href: "contact.html", label: "Contact" },
   ];
 
-  let current = (location.pathname.split("/").pop() || "").toLowerCase();
-  if (!current || current.indexOf(".") === -1) current = "index.html";
-  const cur = (href) => (href === current ? ' aria-current="page"' : "");
+  const pageFile = () => {
+    let path = location.pathname || "";
+    try { path = decodeURIComponent(path); } catch (e) { /* keep raw pathname */ }
+    const parts = path.split("/").filter(Boolean);
+    let file = (parts.pop() || "").toLowerCase();
+    if (!file || file === "index.html") return "index.html";
+    if (file.indexOf(".") === -1) file += ".html";
+    return file;
+  };
+  const current = pageFile();
+  const cur = (href) => {
+    const target = String(href).split("/").pop().toLowerCase();
+    return target === current ? ' aria-current="page"' : "";
+  };
   const donateHref = document.getElementById("donate") ? "#donate" : "index.html#donate";
 
   const MARK = `<svg viewBox="0 0 36 24" aria-hidden="true"><path fill="currentColor" d="M1 22 L9 2 H13 L5 22 Z"/><path fill="currentColor" d="M12 22 L20 2 H24 L16 22 Z"/><path fill="currentColor" d="M23 22 L31 2 H35 L27 22 Z"/></svg>`;
