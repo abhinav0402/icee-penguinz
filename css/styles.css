@@ -266,12 +266,13 @@ body.no-scroll { overflow: hidden; }
   }
   .hero-robot {
     position: absolute;
-    width: min(860px, 58vw);
+    width: clamp(500px, 48vw, 730px);
     height: auto;
     max-width: none;
     max-height: none;
-    left: max(30%, 440px);
-    top: 272px;
+    left: auto;
+    right: max(132px, 10vw);
+    top: 178px;
     bottom: auto;
     transform: none;
     margin: 0;
