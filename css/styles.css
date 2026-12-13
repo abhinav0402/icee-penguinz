@@ -271,7 +271,7 @@ body.no-scroll { overflow: hidden; }
     max-width: none;
     max-height: none;
     left: auto;
-    right: calc(max(132px, 10vw) + 3.5vw);
+    right: calc(max(132px, 10vw) + 7vw);
     top: 178px;
     bottom: auto;
     transform: none;
