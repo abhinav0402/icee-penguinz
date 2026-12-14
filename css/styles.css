@@ -589,3 +589,34 @@ body.no-scroll { overflow: hidden; }
 }
 .ph.has-photo > img[src*="fundraiser"] { object-position: center 20%; }
 .ph.has-photo > img[src*="e-waste"] { object-position: center 62%; }
+
+/* ---------- 3D robot viewer ---------- */
+.angles-stage model-viewer { display: none; width: 100%; height: 100%; background: #ECECEC; --poster-color: #ECECEC; }
+.angles-stage.is-3d model-viewer { display: block; }
+.angles-stage.is-3d > img { display: none; }
+.angles-stage.is-3d { touch-action: pan-y; }
+.mv-progress { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(260px, 60%); text-align: center;
+  font-family: var(--font-mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--navy); }
+.mv-progress .bar { display: block; height: 4px; margin-top: 10px; border-radius: 4px; background: rgba(10,22,40,.15); overflow: hidden; }
+.mv-progress .bar span { display: block; height: 100%; width: 0; background: var(--navy); transition: width .2s; }
+.mv-progress.done { display: none; }
+.mv-ui { display: none; }
+.angles-stage.is-3d .mv-ui {
+  display: flex; align-items: center; gap: 10px; position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);
+  background: rgba(10,22,40,.82); border: 1px solid rgba(127,216,255,.35); border-radius: 999px; padding: 6px 6px 6px 14px;
+}
+.mv-hint { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--frost); white-space: nowrap; }
+.mv-reset {
+  font-family: var(--font-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; cursor: pointer;
+  border: 1px solid rgba(127,216,255,.4); background: transparent; color: var(--ice); border-radius: 999px; padding: 8px 14px; min-height: 36px;
+}
+.mv-reset:hover { background: var(--ice); color: var(--navy); }
+.mv-reset:focus-visible, .angles-stage model-viewer:focus-visible { outline: 2px solid var(--ice); outline-offset: 2px; }
+@media (max-width: 639px) {
+  .angles-stage.is-3d .mv-ui { left: auto; right: 10px; transform: none; bottom: 10px; padding: 4px; }
+  .mv-hint { display: none; }
+}
+@media (max-width: 639px) {
+  .angles-stage.is-3d { aspect-ratio: 1 / 1; max-height: 70vh; }
+  .mv-reset { padding: 6px 10px; min-height: 32px; font-size: .66rem; }
+}

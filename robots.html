@@ -60,16 +60,23 @@
         </div>
         <div class="angles reveal" data-angles>
           <div class="angles-tabs" role="tablist" aria-label="Robot views">
-            <button type="button" role="tab" id="angle-tab-iso" aria-controls="angle-stage" aria-selected="true" tabindex="0" data-src="assets/img/robot/iso.jpg" data-alt="Three-quarter view of our goBILDA Starter Bot" data-caption="The whole robot: drivetrain, intake and shooter tower.">[ 3/4 view ]</button>
+            <button type="button" role="tab" id="angle-tab-iso" aria-controls="angle-stage" aria-selected="true" tabindex="0" data-src="assets/img/robot/iso.jpg" data-alt="Three-quarter view of our goBILDA Starter Bot" data-caption="3D model of the goBILDA Starter Bot. Drag to look from any angle, and scroll or pinch to zoom." data-model>[ 3D view ]</button>
             <button type="button" role="tab" id="angle-tab-top" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/top.jpg" data-alt="Top view of our goBILDA Starter Bot" data-caption="From above: a drive motor on each corner and the intake rollers across one end.">[ Top ]</button>
             <button type="button" role="tab" id="angle-tab-side" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/side.jpg" data-alt="Side view of our goBILDA Starter Bot" data-caption="Side view of the chassis, shooter tower and wheels.">[ Side ]</button>
             <button type="button" role="tab" id="angle-tab-front" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/front.jpg" data-alt="Front view of our goBILDA Starter Bot showing the intake" data-caption="The intake rollers that pick up the ball.">[ Front intake ]</button>
           </div>
-          <div class="angles-stage brackets" id="angle-stage" role="tabpanel" aria-labelledby="angle-tab-iso">
-            <img src="assets/img/robot/iso.jpg" alt="Three-quarter view of our goBILDA Starter Bot" width="1200" height="750">
-            <span class="angles-hud">VIEW · <b>3/4 VIEW</b></span>
+          <div class="angles-stage brackets is-3d" id="angle-stage" role="tabpanel" aria-labelledby="angle-tab-iso">
+            <model-viewer src="assets/3d/starter-bot.glb" alt="3D model of the goBILDA Starter Bot. Drag to look at it from any angle." camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="20deg" interaction-prompt="none" shadow-intensity="0.9" shadow-softness="0.8" exposure="1" environment-image="neutral" tone-mapping="neutral" camera-orbit="-35deg 66deg 78%" field-of-view="auto" min-field-of-view="10deg" interpolation-decay="120">
+              <div class="mv-progress" slot="progress-bar">Loading 3D model<span class="bar"><span></span></span></div>
+            </model-viewer>
+            <img src="assets/img/robot/iso.jpg" alt="Three-quarter view of our goBILDA Starter Bot" width="1200" height="750" draggable="false">
+            <span class="angles-hud">VIEW · <b>3D VIEW</b></span>
+            <div class="mv-ui">
+              <span class="mv-hint">Drag to spin · Scroll to zoom</span>
+              <button type="button" class="mv-reset">Reset view</button>
+            </div>
           </div>
-          <p class="angles-caption" aria-live="polite">The whole robot: drivetrain, intake and shooter tower.</p>
+          <p class="angles-caption" aria-live="polite">3D model of the goBILDA Starter Bot. Drag to look from any angle, and scroll or pinch to zoom.</p>
         </div>
       </div>
     </section>
@@ -92,5 +99,7 @@
   <div id="site-footer"></div>
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
+  <script>self.ModelViewerElement = { dracoDecoderLocation: "js/vendor/draco/" };</script>
+  <script type="module" src="js/vendor/model-viewer.min.js"></script>
 </body>
 </html>

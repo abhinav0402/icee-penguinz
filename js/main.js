@@ -275,27 +275,50 @@
   }
 })();
 
-/* ---------- Robot angle viewer ---------- */
+/* ---------- Robot angle viewer (3D model + photo views) ---------- */
 document.querySelectorAll("[data-angles]").forEach((root) => {
   const tabs = [...root.querySelectorAll('[role="tab"]')];
   const stage = root.querySelector('[role="tabpanel"]');
   const img = stage.querySelector("img");
+  const mv = stage.querySelector("model-viewer");
   const hud = stage.querySelector(".angles-hud b");
   const caption = root.querySelector(".angles-caption");
-  tabs.forEach((t) => { const pre = new Image(); pre.src = t.dataset.src; });
+  const label = (t) => t.textContent.replace(/[\[\]]/g, "").trim().toUpperCase();
+  tabs.forEach((t) => { if (!t.hasAttribute("data-model")) { const p = new Image(); p.src = t.dataset.src; } });
+
+  if (mv) {
+    // phones get a square box, so start a little further back there
+    const start = { orbit: window.matchMedia("(max-width: 639px)").matches
+      ? mv.getAttribute("camera-orbit").replace(/\S+$/, "105%") : mv.getAttribute("camera-orbit") };
+    mv.setAttribute("camera-orbit", start.orbit);
+    const bar = stage.querySelector(".mv-progress .bar span");
+    const prog = stage.querySelector(".mv-progress");
+    mv.addEventListener("progress", (e) => {
+      const p = e.detail.totalProgress;
+      if (bar) bar.style.width = `${Math.round(p * 100)}%`;
+      if (p >= 1 && prog) prog.classList.add("done");
+    });
+    // stop spinning by itself once someone grabs it
+    mv.addEventListener("camera-change", (e) => { if (e.detail.source === "user-interaction") mv.removeAttribute("auto-rotate"); });
+    stage.querySelector(".mv-reset")?.addEventListener("click", () => {
+      mv.cameraOrbit = start.orbit; mv.cameraTarget = "auto"; mv.fieldOfView = "auto";
+      mv.resetTurntableRotation?.(); mv.jumpCameraToGoal?.();
+    });
+  }
+
   const select = (tab, focus) => {
     tabs.forEach((t) => { const on = t === tab; t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1; });
     stage.setAttribute("aria-labelledby", tab.id);
     if (focus) tab.focus();
-    if (img.getAttribute("src") === tab.dataset.src) return;
+    const is3d = tab.hasAttribute("data-model") && !!mv;
+    stage.classList.toggle("is-3d", is3d);
+    hud.textContent = label(tab);
+    caption.textContent = tab.dataset.caption;
+    if (is3d || img.getAttribute("src") === tab.dataset.src) return;
     img.classList.add("is-fading");
-    setTimeout(() => {
-      img.src = tab.dataset.src; img.alt = tab.dataset.alt;
-      hud.textContent = tab.textContent.replace(/[\[\]]/g, "").trim().toUpperCase();
-      caption.textContent = tab.dataset.caption;
-      img.classList.remove("is-fading");
-    }, 180);
+    setTimeout(() => { img.src = tab.dataset.src; img.alt = tab.dataset.alt; img.classList.remove("is-fading"); }, 180);
   };
+
   tabs.forEach((t, i) => {
     t.addEventListener("click", () => select(t));
     t.addEventListener("keydown", (e) => {
