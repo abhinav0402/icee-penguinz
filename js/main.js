@@ -30,18 +30,27 @@
   </svg>`;
 
   const ICONS = {
-    instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
-    youtube: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>',
-    facebook: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>',
+    instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
+    youtube: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.5 15.5 12 10 14.5z" fill="currentColor" stroke="none"/></svg>',
+    facebook: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>',
   };
 
   /* ---------- Header ---------- */
+  const ARROW = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>`;
+  const JOIN = (label, extra) => `<span class="join-goo" aria-hidden="true"><span class="blob blob-pill"></span><span class="blob blob-orb"></span></span><span class="join-label">${label}</span><span class="join-arrow">${ARROW}</span>`;
+
   const headerSlot = document.getElementById("site-header");
   if (headerSlot) {
     headerSlot.outerHTML = `
+    <svg class="goo-defs" aria-hidden="true" focusable="false">
+      <filter id="goo" x="-30%" y="-40%" width="160%" height="180%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="blur"/>
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -10"/>
+      </filter>
+    </svg>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" id="header">
-      <div class="container nav">
+      <div class="nav">
         <a class="brand" href="index.html" aria-label="${T.name} home">
           ${LOGO}
           <span class="brand-text">
@@ -49,18 +58,21 @@
             <span class="brand-num">FTC #${T.number}</span>
           </span>
         </a>
-        <nav aria-label="Main">
+        <nav class="pill-chain" aria-label="Main">
+          <div class="chain-goo" aria-hidden="true">
+            ${PAGES.map((p) => `<span class="${p.href === current || (p.href === "index.html" && (current === "" || current === "/")) ? "is-on" : ""}">${p.label}</span>`).join("")}
+          </div>
           <ul class="nav-links">
             ${PAGES.map((p) => `<li><a href="${p.href}"${cur(p.href)}>${p.label}</a></li>`).join("")}
           </ul>
         </nav>
-        <a class="btn btn-primary nav-cta" href="contact.html"${cur("contact.html")}>Contact</a>
+        <a class="join join--nav nav-cta" href="contact.html"${cur("contact.html")}>${JOIN("Contact")}</a>
         <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><span></span></button>
       </div>
     </header>
     <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
       ${PAGES.map((p) => `<a href="${p.href}"${cur(p.href)}>${p.label}</a>`).join("")}
-      <a class="btn btn-primary" href="contact.html">Contact / Join</a>
+      <a class="join" href="contact.html">${JOIN("Contact / Join")}</a>
     </nav>`;
   }
 
@@ -69,15 +81,15 @@
   if (footerSlot) {
     const year = new Date().getFullYear();
     footerSlot.outerHTML = `
-    <hr class="divider">
     <footer class="site-footer">
-      <div class="container">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
         <div class="footer-grid">
           <div>
-            <a class="brand" href="index.html" style="margin-bottom:14px">${LOGO}
+            <a class="brand" href="index.html">${LOGO}
               <span class="brand-text"><span class="brand-name">${T.name}</span><span class="brand-num">FTC #${T.number}</span></span>
             </a>
-            <p style="max-width:320px">${T.tagline}</p>
+            <p>${T.tagline}</p>
           </div>
           <div>
             <h4>Explore</h4>
@@ -86,7 +98,7 @@
           <div>
             <h4>Contact</h4>
             <ul>
-              <li><span style="display:inline-block;padding:6px 0">${T.city}</span></li>
+              <li><span>${T.city}</span></li>
               <li><a href="mailto:${T.email}">${T.email}</a></li>
               <li><a href="contact.html">Join the team</a></li>
             </ul>
@@ -100,11 +112,11 @@
             </div>
           </div>
         </div>
-        <hr class="divider">
-        <div class="footer-bottom">
-          <span>© ${year} ${T.name} · FTC Team #${T.number}</span>
-          <span>FIRST® and FIRST® Tech Challenge are trademarks of FIRST. This site is run by the team, not by FIRST.</span>
-        </div>
+      </div>
+      <p class="footer-mark" aria-hidden="true">${T.name}</p>
+      <div class="footer-bottom">
+        <span>© ${year} ${T.name} · FTC Team #${T.number}</span>
+        <span>FIRST® and FIRST® Tech Challenge are trademarks of FIRST. This site is run by the team, not by FIRST.</span>
       </div>
     </footer>`;
   }
@@ -126,8 +138,16 @@
     img.className = "photo";
     img.alt = ph.dataset.alt || "";
     img.decoding = "async";
-    img.onload = () => { ph.textContent = ""; ph.appendChild(img); ph.classList.add("has-photo"); };
+    img.loading = ph.hasAttribute("data-eager") ? "eager" : "lazy";
+    const done = () => {
+      ph.querySelectorAll(":scope > span").forEach((s) => s.remove());
+      ph.classList.add("has-photo");
+    };
+    img.onload = done;
+    // Lazy images only fetch once they are in the document.
+    ph.appendChild(img);
     img.src = ph.dataset.photo;
+    if (img.complete && img.naturalWidth) done();
   });
 
   /* ---------- Copy email popup (Contact page) ---------- */
@@ -167,7 +187,16 @@
 
   /* ---------- Header scroll state ---------- */
   const header = document.getElementById("header");
-  const onScroll = () => header && header.classList.toggle("scrolled", window.scrollY > 40);
+  const bars = document.querySelector(".progress");
+  const onScroll = () => {
+    header && header.classList.toggle("scrolled", window.scrollY > 40);
+    if (!bars) return;
+    const hero = document.querySelector(".hero, .mini-hero");
+    if (!hero) return;
+    const r = hero.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, -r.top / Math.max(r.height * 0.8, 1)));
+    bars.dataset.active = String(p < 0.34 ? 0 : p < 0.67 ? 1 : 2);
+  };
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
@@ -195,7 +224,7 @@
         else if (!e.shiftKey && i === items.length - 1) { e.preventDefault(); items[0].focus(); }
       }
     });
-    window.addEventListener("resize", () => { if (window.innerWidth >= 1100) setOpen(false); });
+    window.addEventListener("resize", () => { if (window.innerWidth > 980) setOpen(false); });
   }
 
   /* ---------- Scroll reveal + counters ---------- */

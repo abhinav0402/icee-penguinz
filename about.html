@@ -9,118 +9,133 @@
   <link rel="icon" href="assets/penguin.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <div id="site-header"></div>
 
   <main id="main">
-    <section class="page-hero blueprint">
-      <div class="container">
-        <span class="eyebrow">// About us</span>
+    <section class="mini-hero">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="progress" data-active="0" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p class="kicker">About us</p>
         <h1>Built by students.<br>Driven by curiosity.</h1>
-        <div class="pill"><span class="dot"></span>Rookie team · Season <span data-team="season">2026–27</span></div>
-        <p>We're <span data-team="name">Icee Penguinz</span>, FTC Team #<span data-team="number">37353</span> from <span data-team="city">Frisco, Texas</span>, and <span data-team="season">2026–27</span> is our very first season.</p>
+        <div class="hero-tools"><span class="glass">Rookie team · Season <span data-team="season">2026–27</span></span></div>
+        <p class="two-tone"><span class="tone-a">We're <span data-team="name">Icee Penguinz</span>, FTC Team #<span data-team="number">37353</span> from <span data-team="city">Frisco, Texas</span>,</span><span class="tone-b"> and <span data-team="season">2026–27</span> is our very first season.</span></p>
       </div>
     </section>
 
-    <!-- STORY + TIMELINE -->
-    <section class="section">
-      <div class="container split">
-        <div class="reveal">
-          <span class="eyebrow">// 01 — Our story</span>
-          <h2>A brand-new team with big goals.</h2>
-          <p class="lead">This is our rookie year. We started with ten students, a kit of parts and a lot of questions. Now we're learning to design in CAD, build, code and compete, all for the first time.</p>
-          <p>Our mission is to learn as much as we can in our first season, build a robot we're proud of, and share what we learn with our community.</p>
-        </div>
-        <div class="ph round reveal" style="aspect-ratio:16/10" data-photo="assets/img/team-group.jpg" data-alt="The Icee Penguinz team"><span>Team photo</span></div>
-      </div>
-    </section>
-
-    <section class="section section--light">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">// 02 — The team</span>
-          <h2>Team members</h2>
-          <p class="lead">Every member works on at least one subteam: code, build, CAD or outreach.</p>
-        </div>
-        <!-- Photos: put each picture in assets/team/ with the file name shown in data-photo (e.g. assets/team/vihan.jpg).
-             It shows up automatically; until then a placeholder box is shown. -->
-        <div class="grid grid-auto members">
-          <article class="card member reveal"><div class="ph square" data-photo="assets/team/vedanth.png" data-alt="Vedanth A."><span>Add photo</span></div><div class="body"><h3>Vedanth A.</h3><span class="role">Team Captain</span><div class="tags"><span class="tag tag-lead">Captain</span><span class="tag">Build</span></div></div></article>
-          <article class="card member reveal"><div class="ph square" data-photo="assets/team/vihan.png" data-alt="Vihan P."><span>Add photo</span></div><div class="body"><h3>Vihan P.</h3><span class="role">Lead Coder</span><div class="tags"><span class="tag tag-lead">Lead</span><span class="tag">Code</span></div></div></article>
-          <article class="card member reveal"><div class="ph square" data-photo="assets/team/rohan.png" data-alt="Rohan R."><span>Add photo</span></div><div class="body"><h3>Rohan R.</h3><span class="role">Lead Strategist</span><div class="tags"><span class="tag tag-lead">Lead</span><span class="tag">Strategy</span></div></div></article>
-          <article class="card member reveal"><div class="ph square" data-photo="assets/team/advay.png" data-alt="Advay D."><span>Add photo</span></div><div class="body"><h3>Advay D.</h3><span class="role">Lead Builder</span><div class="tags"><span class="tag tag-lead">Lead</span><span class="tag">Build</span></div></div></article>
-          <article class="card member reveal"><div class="ph square" data-photo="assets/team/veer.png" data-alt="Veer H."><span>Add photo</span></div><div class="body"><h3>Veer H.</h3><span class="role">Builder</span><div class="tags"><span class="tag">Build</span></div></div></article>
-          <article class="card member reveal"><div class="ph square" data-photo="assets/team/arika.png" data-alt="Arika"><span>Add photo</span></div><div class="body"><h3>Arika</h3><span class="role">Builder</span><div class="tags"><span class="tag">Build</span></div></div></article>
-          <article class="card member reveal"><div class="ph square" data-photo="assets/team/sidharth.png" data-alt="Sidharth E."><span>Add photo</span></div><div class="body"><h3>Sidharth E.</h3><span class="role">Lead CAD Designer</span><div class="tags"><span class="tag tag-lead">Lead</span><span class="tag">CAD</span></div></div></article>
-          <article class="card member reveal"><div class="ph square" data-photo="assets/team/ved.png" data-alt="Ved L."><span>Add photo</span></div><div class="body"><h3>Ved L.</h3><span class="role">Lead Outreach</span><div class="tags"><span class="tag tag-lead">Lead</span><span class="tag">Outreach</span></div></div></article>
-          <article class="card member reveal"><div class="ph square" data-photo="assets/team/akanash.png" data-alt="Akanash B."><span>Add photo</span></div><div class="body"><h3>Akanash B.</h3><span class="role">Outreach</span><div class="tags"><span class="tag">Outreach</span></div></div></article>
-          <article class="card member reveal"><div class="ph square" data-photo="assets/team/akira.png" data-alt="Akira"><span>Add photo</span></div><div class="body"><h3>Akira</h3><span class="role">Outreach</span><div class="tags"><span class="tag">Outreach</span></div></div></article>
+    <section class="band band--plain">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="band-pad split split--57">
+          <div class="reveal">
+            <p class="kicker">Our story</p>
+            <h2>A brand-new team with big goals.</h2>
+            <p class="lead">This is our rookie year. We started with ten students, a kit of parts and a lot of questions. Now we're learning to design in CAD, build, code and compete, all for the first time.</p>
+            <p class="dim" style="margin-top:16px">Our mission is to learn as much as we can in our first season, build a robot we're proud of, and share what we learn with our community.</p>
+          </div>
+          <div class="stack story-photo reveal">
+            <div class="card-face">
+              <div class="ph" data-photo="assets/img/team-group.jpg" data-alt="The Icee Penguinz team"><span>Team photo</span></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- MEMBERS -->
-    <section class="section section--dark blueprint">
-      <div class="container split">
-        <div class="reveal">
-          <span class="eyebrow">// 03 — Rookie season</span>
-          <h2>Our first season</h2>
-          <p class="lead">From day one to our first qualifier in just a few months.</p>
-        </div>
-        <ol class="timeline reveal">
-          <li><span class="year">Sep 2026</span><h3>Team founded</h3><p>Ten students came together and became FTC Team #<span data-team="number">37353</span>, just in time for the new season's game.</p></li>
-          <li><span class="year">Sep – Nov 2026</span><h3>Built &amp; coded our robot</h3><p>We designed, built, wired and programmed our first competition robot in about three months.</p></li>
-          <li><span class="year">Dec 2026</span><h3>First qualifier: 5th place</h3><p>We competed in our first qualifier and placed 5th, higher than most rookie teams.</p></li>
-          <li class="upcoming"><span class="year">Coming up</span><h3>Next competitions</h3><p>Improving our robot with what we learned and competing again for the rest of the season.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- MENTORS -->
-    <section class="section section--light">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">// 04 — Mentors</span>
-          <h2>Mentors &amp; coaches</h2>
-        </div>
-        <div class="grid grid-3">
-          <article class="card brackets reveal">
-            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l9 4-9 4-9-4 9-4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9"/></svg></div>
-            <h3>Suba</h3>
-            <span class="role" style="color:var(--slate);display:block;margin-bottom:12px">Coach</span>
-            <div class="tags"><span class="tag tag-lead">Coach</span><span class="tag">Icee Penguinz</span></div>
-          </article>
-          <article class="card brackets reveal">
-            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l9 4-9 4-9-4 9-4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9"/></svg></div>
-            <h3>Ramesh</h3>
-            <span class="role" style="color:var(--slate);display:block;margin-bottom:12px">Coach</span>
-            <div class="tags"><span class="tag tag-lead">Coach</span><span class="tag">Icee Penguinz</span></div>
-          </article>
-          <article class="card brackets reveal">
-            <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
-            <h3>Samit</h3>
-            <span class="role" style="color:var(--slate);display:block;margin-bottom:12px">Mentor from Titanium Robotics</span>
-            <div class="tags"><span class="tag tag-lead">Mentor</span><span class="tag">Titanium Robotics</span></div>
-          </article>
+    <section class="band band--ice">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="band-pad">
+          <div class="reveal" style="max-width:46ch">
+            <p class="kicker">The team</p>
+            <h2>Team members</h2>
+            <p class="lead dim">Every member works on at least one subteam: code, build, CAD or outreach.</p>
+          </div>
+          <div class="portrait-wall">
+            <article class="portrait is-anchor reveal"><div class="ph portrait-ph" data-photo="assets/team/vedanth.jpg" data-alt="Vedanth A."><span>Add photo</span></div><div class="portrait-meta"><div class="portrait-id"><h3>Vedanth A.</h3><span class="role">Team Captain</span></div><div class="chips"><span>Captain</span><span>Build</span></div></div></article>
+            <article class="portrait is-lead reveal"><div class="ph portrait-ph" data-photo="assets/team/vihan.jpg" data-alt="Vihan P."><span>Add photo</span></div><div class="portrait-meta"><div class="portrait-id"><h3>Vihan P.</h3><span class="role">Lead Coder</span></div><div class="chips"><span>Lead</span><span>Code</span></div></div></article>
+            <article class="portrait is-lead reveal"><div class="ph portrait-ph" data-photo="assets/team/rohan.jpg" data-alt="Rohan R."><span>Add photo</span></div><div class="portrait-meta"><div class="portrait-id"><h3>Rohan R.</h3><span class="role">Lead Strategist</span></div><div class="chips"><span>Lead</span><span>Strategy</span></div></div></article>
+            <article class="portrait is-lead reveal"><div class="ph portrait-ph" data-photo="assets/team/advay.jpg" data-alt="Advay D."><span>Add photo</span></div><div class="portrait-meta"><div class="portrait-id"><h3>Advay D.</h3><span class="role">Lead Builder</span></div><div class="chips"><span>Lead</span><span>Build</span></div></div></article>
+            <article class="portrait reveal"><div class="ph portrait-ph" data-photo="assets/team/veer.jpg" data-alt="Veer H."><span>Add photo</span></div><div class="portrait-meta"><div class="portrait-id"><h3>Veer H.</h3><span class="role">Builder</span></div><div class="chips"><span>Build</span></div></div></article>
+            <article class="portrait reveal"><div class="ph portrait-ph" data-photo="assets/team/arika.jpg" data-alt="Arika"><span>Add photo</span></div><div class="portrait-meta"><div class="portrait-id"><h3>Arika</h3><span class="role">Builder</span></div><div class="chips"><span>Build</span></div></div></article>
+            <article class="portrait is-lead reveal"><div class="ph portrait-ph" data-photo="assets/team/sidharth.jpg" data-alt="Sidharth E."><span>Add photo</span></div><div class="portrait-meta"><div class="portrait-id"><h3>Sidharth E.</h3><span class="role">Lead CAD Designer</span></div><div class="chips"><span>Lead</span><span>CAD</span></div></div></article>
+            <article class="portrait is-lead reveal"><div class="ph portrait-ph" data-photo="assets/team/ved.jpg" data-alt="Ved L."><span>Add photo</span></div><div class="portrait-meta"><div class="portrait-id"><h3>Ved L.</h3><span class="role">Lead Outreach</span></div><div class="chips"><span>Lead</span><span>Outreach</span></div></div></article>
+            <article class="portrait reveal"><div class="ph portrait-ph" data-photo="assets/team/akanash.jpg" data-alt="Akanash B."><span>Add photo</span></div><div class="portrait-meta"><div class="portrait-id"><h3>Akanash B.</h3><span class="role">Outreach</span></div><div class="chips"><span>Outreach</span></div></div></article>
+            <article class="portrait reveal"><div class="ph portrait-ph" data-photo="assets/team/akira.jpg" data-alt="Akira"><span>Add photo</span></div><div class="portrait-meta"><div class="portrait-id"><h3>Akira</h3><span class="role">Outreach</span></div><div class="chips"><span>Outreach</span></div></div></article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- VALUES -->
-    <section class="section">
-      <div class="container">
-        <div class="section-head center reveal">
-          <span class="eyebrow">// 05 — Values</span>
-          <h2>What we stand for</h2>
+    <section class="band band--ink">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="band-pad split">
+          <div class="sticky reveal">
+            <p class="kicker">Rookie season</p>
+            <h2>Our first season</h2>
+            <p class="lead dim">From day one to our first qualifier in just a few months.</p>
+          </div>
+          <ol class="timeline reveal">
+            <li><span class="glass">Sep 2026</span><h3>Team founded</h3><p>Ten students came together and became FTC Team #<span data-team="number">37353</span>, just in time for the new season's game.</p></li>
+            <li><span class="glass">Sep – Nov 2026</span><h3>Built &amp; coded our robot</h3><p>We designed, built, wired and programmed our first competition robot in about three months.</p></li>
+            <li><span class="glass">Dec 2026</span><h3>First qualifier: 5th place</h3><p>We competed in our first qualifier and placed 5th, higher than most rookie teams.</p></li>
+            <li class="upcoming"><span class="glass glass--hollow">Coming up</span><h3>Next competitions</h3><p>Improving our robot with what we learned and competing again for the rest of the season.</p></li>
+          </ol>
         </div>
-        <div class="grid grid-4">
-          <article class="card brackets reveal"><h3>Gracious Professionalism®</h3><p>Compete hard, treat everyone with respect.</p></article>
-          <article class="card brackets reveal"><h3>Coopertition®</h3><p>Help other teams, even the ones we play against.</p></article>
-          <article class="card brackets reveal"><h3>Innovation</h3><p>Try new ideas, test them, and improve.</p></article>
-          <article class="card brackets reveal"><h3>Learning</h3><p>Everyone teaches, everyone learns.</p></article>
+      </div>
+    </section>
+
+    <section class="band band--plain">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="band-pad">
+          <div class="reveal">
+            <p class="kicker">Mentors</p>
+            <h2>Mentors &amp; coaches</h2>
+          </div>
+          <ul class="mentor-list">
+            <li class="reveal">
+              <h3>Suba</h3>
+              <span class="role">Coach</span>
+              <div class="chips"><span>Coach</span><span>Icee Penguinz</span></div>
+            </li>
+            <li class="reveal">
+              <h3>Ramesh</h3>
+              <span class="role">Coach</span>
+              <div class="chips"><span>Coach</span><span>Icee Penguinz</span></div>
+            </li>
+            <li class="reveal">
+              <h3>Samit</h3>
+              <span class="role">Mentor from Titanium Robotics</span>
+              <div class="chips"><span>Mentor</span><span>Titanium Robotics</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--ice">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="band-pad value-wrap">
+          <p class="wordmark" aria-hidden="true">Icee Penguinz</p>
+          <div class="reveal" style="text-align:center;position:relative;z-index:1">
+            <p class="kicker">Values</p>
+            <h2>What we stand for</h2>
+          </div>
+          <div class="value-grid">
+            <article class="reveal"><h3>Gracious Professionalism®</h3><p>Compete hard, treat everyone with respect.</p></article>
+            <article class="reveal"><h3>Coopertition®</h3><p>Help other teams, even the ones we play against.</p></article>
+            <article class="reveal"><h3>Innovation</h3><p>Try new ideas, test them, and improve.</p></article>
+            <article class="reveal"><h3>Learning</h3><p>Everyone teaches, everyone learns.</p></article>
+          </div>
         </div>
       </div>
     </section>

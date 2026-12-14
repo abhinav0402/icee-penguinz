@@ -9,88 +9,107 @@
   <link rel="icon" href="assets/penguin.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <div id="site-header"></div>
 
   <main id="main">
-    <section class="page-hero blueprint">
-      <div class="container">
-        <span class="eyebrow">// Our robot</span>
+    <section class="mini-hero robot-hero">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="progress" data-active="0" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p class="kicker">Our robot</p>
         <h1>Our first robot.</h1>
-        <div class="pill"><span class="dot"></span>Rookie season · <span data-team="season">2026–27</span></div>
-        <p>Designed, built and programmed by our students for this season's game.</p>
+        <div class="hero-tools"><span class="glass">Rookie season · <span data-team="season">2026–27</span></span></div>
+        <p class="two-tone"><span class="tone-a">Designed, built and programmed by our students</span><span class="tone-b"> for this season's game.</span></p>
+        <img class="cutout" src="assets/robot/hero-robot.webp" alt="" width="1000" height="727">
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="split" style="align-items:start">
-          <div>
-            <div class="ph round" style="aspect-ratio:4/3" data-photo="assets/img/robot-build.jpg" data-alt="Team members building our goBILDA Starter Bot"><span>Robot photo</span></div>
-          </div>
-          <div>
-            <span class="eyebrow">// Season <span data-team="season">2026–27</span></span>
-            <h2>goBILDA Starter Bot</h2>
-            <p class="lead">We are using an FTC starter bot. The FTC goBILDA Starter Bot is a versatile and reliable robot designed to help teams learn the fundamentals of robotics and engineering.</p>
-            <p>Built with goBILDA components, it provides a strong foundation for programming, building, and customizing a robot to complete various FTC challenges.</p>
-            <h3>Rookie season goals</h3>
-            <div class="tags"><span class="tag award">Competed at our first qualifier ✓</span><span class="tag award">Score in autonomous</span><span class="tag award">Finish our engineering portfolio</span></div>
-          </div>
-        </div>
-
-        <span class="eyebrow" style="margin-top:clamp(40px,6vw,64px)">// Robot specs</span>
-        <div class="spec-grid">
-          <div class="spec-card brackets"><span class="spec-label">Drivetrain</span><p>4 goBILDA Series 5 motors with VEX wheels, so we can drive in every direction</p></div>
-          <div class="spec-card brackets"><span class="spec-label">Intake</span><p>Intake motor collects the ball, then our windmill motors send it on to the shooter</p></div>
-          <div class="spec-card brackets"><span class="spec-label">Scoring</span><p>Advanced motor with a wheel attached that shoots the ball into the hoop</p></div>
-          <div class="spec-card brackets"><span class="spec-label">Autonomous</span><p>We start at the wall, shoot the ball into the hoop, and then park while leaving space for the other team to park</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--dark blueprint" id="angles">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">// Robot views</span>
-          <h2>Our first robot, from every angle.</h2>
-          <p>goBILDA Starter Bot · Season <span data-team="season">2026–27</span> · built and programmed by students.</p>
-        </div>
-        <div class="angles reveal" data-angles>
-          <div class="angles-tabs" role="tablist" aria-label="Robot views">
-            <button type="button" role="tab" id="angle-tab-iso" aria-controls="angle-stage" aria-selected="true" tabindex="0" data-src="assets/img/robot/iso.jpg" data-alt="Three-quarter view of our goBILDA Starter Bot" data-caption="A 3D model of our modified goBILDA starter bot. Drag to look from any angle, and scroll or pinch to zoom." data-model>[ 3D view ]</button>
-            <button type="button" role="tab" id="angle-tab-top" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/top.jpg" data-alt="Top view of our goBILDA Starter Bot" data-caption="From above: a drive motor on each corner and the intake rollers across one end.">[ Top ]</button>
-            <button type="button" role="tab" id="angle-tab-side" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/side.jpg" data-alt="Side view of our goBILDA Starter Bot" data-caption="Side view of the chassis, shooter tower and wheels.">[ Side ]</button>
-            <button type="button" role="tab" id="angle-tab-front" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/front.jpg" data-alt="Front view of our goBILDA Starter Bot showing the intake" data-caption="The intake rollers that pick up the ball.">[ Front intake ]</button>
-          </div>
-          <div class="angles-stage brackets is-3d" id="angle-stage" role="tabpanel" aria-labelledby="angle-tab-iso">
-            <model-viewer src="assets/3d/starter-bot.glb" alt="A 3D model of our modified goBILDA starter bot. Drag to look at it from any angle." camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="20deg" interaction-prompt="none" shadow-intensity="0.9" shadow-softness="0.8" exposure="1" environment-image="neutral" tone-mapping="neutral" camera-orbit="-35deg 66deg 78%" field-of-view="auto" min-field-of-view="10deg" interpolation-decay="120">
-              <div class="mv-progress" slot="progress-bar">Loading 3D model<span class="bar"><span></span></span></div>
-            </model-viewer>
-            <img src="assets/img/robot/iso.jpg" alt="Three-quarter view of our goBILDA Starter Bot" width="1200" height="750" draggable="false">
-            <span class="angles-hud">VIEW · <b>3D VIEW</b></span>
-            <div class="mv-ui">
-              <span class="mv-hint">Drag to spin · Scroll to zoom</span>
-              <button type="button" class="mv-reset">Reset view</button>
+    <section class="band band--plain">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="band-pad">
+          <div class="split split--57">
+            <div class="stack reveal">
+              <div class="card-face">
+                <div class="ph" data-photo="assets/img/robot-build.jpg" data-alt="Team members building our goBILDA Starter Bot"><span>Robot photo</span></div>
+              </div>
+            </div>
+            <div class="reveal">
+              <p class="kicker">Season <span data-team="season">2026–27</span></p>
+              <h2>goBILDA Starter Bot</h2>
+              <p class="lead">We are using an FTC starter bot. The FTC goBILDA Starter Bot is a versatile and reliable robot designed to help teams learn the fundamentals of robotics and engineering.</p>
+              <p class="dim" style="margin-top:14px">Built with goBILDA components, it provides a strong foundation for programming, building, and customizing a robot to complete various FTC challenges.</p>
+              <h3 style="margin-top:28px">Rookie season goals</h3>
+              <div class="goal-row">
+                <span>Competed at our first qualifier ✓</span>
+                <span>Score in autonomous</span>
+                <span>Finish our engineering portfolio</span>
+              </div>
             </div>
           </div>
-          <p class="angles-caption" aria-live="polite">A 3D model of our modified goBILDA starter bot. Drag to look from any angle, and scroll or pinch to zoom.</p>
+          <p class="kicker" style="margin-top:72px">Robot specs</p>
+          <div class="spec-grid">
+            <div><span class="glass glass--ink">Drivetrain</span><p>4 goBILDA Series 5 motors with VEX wheels, so we can drive in every direction</p></div>
+            <div><span class="glass glass--ink">Intake</span><p>Intake motor collects the ball, then our windmill motors send it on to the shooter</p></div>
+            <div><span class="glass glass--ink">Scoring</span><p>Advanced motor with a wheel attached that shoots the ball into the hoop</p></div>
+            <div><span class="glass glass--ink">Autonomous</span><p>We start at the wall, shoot the ball into the hoop, and then park while leaving space for the other team to park</p></div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--light" style="padding-top:clamp(48px,7vw,80px);background:var(--white)">
-      <div class="container">
-        <div class="cta-band blueprint reveal">
-          <span class="eyebrow">// Want to see it live?</span>
-          <h2>Come see us compete</h2>
-          <p>Follow our season for match videos, behind-the-scenes builds and event dates.</p>
-          <div class="btn-row">
-            <a class="btn btn-primary" data-team-href="youtube" href="#" target="_blank" rel="noopener">Watch on YouTube</a>
-            <a class="btn btn-outline" href="contact.html">Contact us</a>
+    <section class="band band--ink" id="angles">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="band-pad">
+          <div class="reveal">
+            <p class="kicker">Robot views</p>
+            <h2>Our first robot, from every angle.</h2>
+            <p class="dim" style="margin-top:12px">goBILDA Starter Bot · Season <span data-team="season">2026–27</span> · built and programmed by students.</p>
           </div>
+          <div class="angles reveal" data-angles style="margin-top:28px">
+            <div class="angles-tabs" role="tablist" aria-label="Robot views">
+              <button type="button" role="tab" id="angle-tab-iso" aria-controls="angle-stage" aria-selected="true" tabindex="0" data-src="assets/img/robot/iso.jpg" data-alt="Three-quarter view of our goBILDA Starter Bot" data-caption="A 3D model of our modified goBILDA starter bot. Drag to look from any angle, and scroll or pinch to zoom." data-model>[ 3D view ]</button>
+              <button type="button" role="tab" id="angle-tab-top" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/top.jpg" data-alt="Top view of our goBILDA Starter Bot" data-caption="From above: a drive motor on each corner and the intake rollers across one end.">[ Top ]</button>
+              <button type="button" role="tab" id="angle-tab-side" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/side.jpg" data-alt="Side view of our goBILDA Starter Bot" data-caption="Side view of the chassis, shooter tower and wheels.">[ Side ]</button>
+              <button type="button" role="tab" id="angle-tab-front" aria-controls="angle-stage" aria-selected="false" tabindex="-1" data-src="assets/img/robot/front.jpg" data-alt="Front view of our goBILDA Starter Bot showing the intake" data-caption="The intake rollers that pick up the ball.">[ Front intake ]</button>
+            </div>
+            <div class="angles-stage is-3d" id="angle-stage" role="tabpanel" aria-labelledby="angle-tab-iso">
+              <model-viewer src="assets/3d/starter-bot.glb" alt="A 3D model of our modified goBILDA starter bot. Drag to look at it from any angle." camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="20deg" interaction-prompt="none" shadow-intensity="0.9" shadow-softness="0.8" exposure="1" environment-image="neutral" tone-mapping="neutral" camera-orbit="-35deg 66deg 78%" field-of-view="auto" min-field-of-view="10deg" interpolation-decay="120">
+                <div class="mv-progress" slot="progress-bar">Loading 3D model<span class="bar"><span></span></span></div>
+              </model-viewer>
+              <img src="assets/img/robot/iso.jpg" alt="Three-quarter view of our goBILDA Starter Bot" width="1200" height="750" draggable="false">
+              <span class="angles-hud">VIEW · <b>3D VIEW</b></span>
+              <div class="mv-ui">
+                <span class="mv-hint">Drag to spin · Scroll to zoom</span>
+                <button type="button" class="mv-reset">Reset view</button>
+              </div>
+            </div>
+            <p class="angles-caption" aria-live="polite">A 3D model of our modified goBILDA starter bot. Drag to look from any angle, and scroll or pinch to zoom.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="kicker">Want to see it live?</p>
+        <h2>Come see us compete</h2>
+        <p>Follow our season for match videos, behind-the-scenes builds and event dates.</p>
+        <div class="hero-actions">
+          <a class="join" data-team-href="youtube" href="#" target="_blank" rel="noopener">
+            <span class="join-goo" aria-hidden="true"><span class="blob blob-pill"></span><span class="blob blob-orb"></span></span>
+            <span class="join-label">Watch on YouTube</span>
+            <span class="join-arrow"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+          <a class="glass-btn" href="contact.html">Contact us</a>
         </div>
       </div>
     </section>
