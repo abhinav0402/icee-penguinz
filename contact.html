@@ -9,79 +9,98 @@
   <link rel="icon" href="assets/penguin.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <div id="site-header"></div>
 
   <main id="main">
-    <section class="page-hero blueprint">
-      <div class="container">
-        <span class="eyebrow">// Contact</span>
+    <section class="mini-hero">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="progress" data-active="0" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p class="kicker">Contact</p>
         <h1>Let's talk.</h1>
-        <p>Questions, sponsorships, outreach invites, or joining the team: we'd love to hear from you.</p>
+        <p class="two-tone"><span class="tone-a">Questions, sponsorships, outreach invites, or joining the team:</span><span class="tone-b"> we'd love to hear from you.</span></p>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container split" style="align-items:start">
-        <div class="reveal">
-          <span class="eyebrow">// Send a message</span>
-          <h2>Contact form</h2>
-          <!-- To receive messages directly, add action="https://formspree.io/f/YOUR_ID" -->
-          <form class="form" id="contact-form" method="POST" novalidate>
-            <div class="form-row">
-              <div class="field">
-                <label for="name">Name</label>
-                <input id="name" name="name" type="text" autocomplete="name" required>
-                <p class="error">Please enter your name.</p>
+    <section class="band band--plain">
+      <div class="frame">
+        <div class="vlines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="band-pad split" style="align-items:start">
+          <div class="reveal">
+            <p class="kicker">Send a message</p>
+            <h2>Contact form</h2>
+            <form class="form" id="contact-form" method="POST" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required>
+                  <p class="error">Please enter your name.</p>
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required>
+                  <p class="error">Please enter a valid email.</p>
+                </div>
               </div>
               <div class="field">
-                <label for="email">Email</label>
-                <input id="email" name="email" type="email" autocomplete="email" required>
-                <p class="error">Please enter a valid email.</p>
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic">
+                  <option>General question</option>
+                  <option>Sponsorship</option>
+                  <option>Outreach / event invite</option>
+                  <option>Joining the team</option>
+                </select>
               </div>
-            </div>
-            <div class="field">
-              <label for="topic">Topic</label>
-              <select id="topic" name="topic">
-                <option>General question</option>
-                <option>Sponsorship</option>
-                <option>Outreach / event invite</option>
-                <option>Joining the team</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" required></textarea>
-              <p class="error">Please write a message.</p>
-            </div>
-            <div><button class="btn btn-primary" type="submit">Send message</button></div>
-            <p class="form-status" id="form-status" role="status">Your email app should open with your message ready to send.</p>
-          </form>
-        </div>
-
-        <div class="reveal">
-          <div class="card section--dark" style="background:var(--navy);color:var(--white);border:var(--border-dk)">
-            <span class="eyebrow" style="color:var(--ice)">// Reach us</span>
-            <h3 style="margin-bottom:20px">Contact info</h3>
-            <ul class="contact-list">
-              <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div class="copy-wrap"><small>Email</small><a data-team-href="email" data-copy-email href="#" data-team="email" aria-haspopup="dialog">flliceepenguinz@gmail.com</a></div></li>
-              <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-6-5.3-6-11a6 6 0 0 1 12 0c0 5.7-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg></span><div><small>Location</small><span data-team="city">Frisco, Texas</span></div></li>
-              <li><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span><div><small>Team number</small>FTC #<span data-team="number">37353</span></div></li>
-            </ul>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+                <p class="error">Please write a message.</p>
+              </div>
+              <div>
+                <button class="join" type="submit">
+                  <span class="join-goo" aria-hidden="true"><span class="blob blob-pill"></span><span class="blob blob-orb"></span></span>
+                  <span class="join-label">Send message</span>
+                  <span class="join-arrow"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                </button>
+              </div>
+              <p class="form-status" id="form-status" role="status">Your email app should open with your message ready to send.</p>
+            </form>
           </div>
 
-          <div class="card" style="margin-top:20px">
-            <span class="eyebrow">// Join the team</span>
-            <h3>Want to join?</h3>
-            <p style="margin-bottom:14px">We recruit new members at the start of each season. No experience needed. If you like building, coding, design or organizing, there's a role for you.</p>
-            <ul class="check-list" style="margin:0">
-              <li>Open to students in grades 7–12</li>
-              <li>Recruiting each summer before kickoff</li>
-              <li>Pick "Joining the team" in the form</li>
-            </ul>
+          <div class="reveal">
+            <div class="info-card">
+              <p class="kicker">Reach us</p>
+              <h3>Contact info</h3>
+              <ul class="contact-list">
+                <li>
+                  <span class="glyph-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+                  <div class="copy-wrap"><small>Email</small><a data-team-href="email" data-copy-email href="#" data-team="email" aria-haspopup="dialog">flliceepenguinz@gmail.com</a></div>
+                </li>
+                <li>
+                  <span class="glyph-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-6-5.3-6-11a6 6 0 0 1 12 0c0 5.7-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg></span>
+                  <div><small>Location</small><span data-team="city">Frisco, Texas</span></div>
+                </li>
+                <li>
+                  <span class="glyph-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span>
+                  <div><small>Team number</small>FTC #<span data-team="number">37353</span></div>
+                </li>
+              </ul>
+            </div>
+            <div class="join-card">
+              <p class="kicker">Join the team</p>
+              <h3>Want to join?</h3>
+              <p class="dim" style="margin-top:10px">We recruit new members at the start of each season. No experience needed. If you like building, coding, design or organizing, there's a role for you.</p>
+              <ul class="plain-list">
+                <li>Open to students in grades 7–12</li>
+                <li>Recruiting each summer before kickoff</li>
+                <li>Pick "Joining the team" in the form</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
