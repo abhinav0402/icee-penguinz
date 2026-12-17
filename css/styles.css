@@ -114,8 +114,8 @@ p { margin: 0 0 1em; }
 .btn-primary:hover, .btn-primary:focus-visible { box-shadow: var(--glow); transform: translateY(-2px); }
 .btn-outline { border-color: rgba(127,216,255,.6); color: var(--white); background: transparent; }
 .btn-outline:hover, .btn-outline:focus-visible { background: rgba(127,216,255,.1); box-shadow: var(--glow); }
-.section:not(.section--dark):not(.section--mid) .btn-outline { color: var(--navy); border-color: var(--navy); }
-.section:not(.section--dark):not(.section--mid) .btn-outline:hover { background: var(--frost); box-shadow: none; }
+.section:not(.section--dark):not(.section--mid) :not(.cta-band) > .btn-row > .btn-outline { color: var(--navy); border-color: var(--navy); }
+.section:not(.section--dark):not(.section--mid) :not(.cta-band) > .btn-row > .btn-outline:hover { background: var(--frost); box-shadow: none; }
 .btn-row { display: flex; flex-direction: column; gap: 12px; }
 @media (min-width: 480px) { .btn-row { flex-direction: row; flex-wrap: wrap; } }
 
@@ -279,6 +279,7 @@ body.no-scroll { overflow: hidden; }
 .feature-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
 .feature-card .body { padding: clamp(22px, 3vw, 32px); display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .feature-card .body .link-arrow { margin-top: auto; align-self: flex-start; }
+.feature-card .body .tag { align-self: flex-start; }
 
 /* Image placeholders: replace with <img> */
 .ph {
@@ -609,7 +610,7 @@ body.no-scroll { overflow: hidden; }
 .mv-hint { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--frost); white-space: nowrap; }
 .mv-reset {
   font-family: var(--font-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; cursor: pointer;
-  border: 1px solid rgba(127,216,255,.4); background: transparent; color: var(--ice); border-radius: 999px; padding: 8px 14px; min-height: 36px;
+  border: 1px solid rgba(127,216,255,.4); background: transparent; color: var(--ice); border-radius: 999px; padding: 8px 14px; min-height: 36px; white-space: nowrap;
 }
 .mv-reset:hover { background: var(--ice); color: var(--navy); }
 .mv-reset:focus-visible, .angles-stage model-viewer:focus-visible { outline: 2px solid var(--ice); outline-offset: 2px; }
