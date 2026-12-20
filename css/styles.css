@@ -141,6 +141,7 @@ p { margin: 0 0 1em; }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 100%; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--white); min-height: 44px; }
 .brand svg { width: 42px; height: 42px; flex: none; }
+.brand-logo { width: 46px; height: 46px; flex: none; object-fit: contain; filter: drop-shadow(0 0 6px rgba(127,216,255,.25)); }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-name { font-family: var(--font-head); font-weight: 700; font-size: 1.05rem; }
 .brand-num { font-family: var(--font-mono); font-size: .7rem; color: var(--ice); letter-spacing: .1em; }
@@ -702,3 +703,39 @@ body.no-scroll { overflow: hidden; }
   .xicon { width: 24px; height: 24px; margin-bottom: 6px; }
   .xstage { max-width: 420px; }
 }
+
+/* ---------- Sponsor (Outreach page) ---------- */
+.sponsor-logo {
+  display: grid; place-items: center; background: var(--white); border: var(--border-lt); border-radius: calc(var(--radius) + 6px);
+  padding: clamp(28px, 5vw, 56px); box-shadow: 0 14px 40px rgba(10,22,40,.08); transition: box-shadow .2s, border-color .2s, transform .2s;
+}
+a.sponsor-logo:hover, a.sponsor-logo:focus-visible { transform: translateY(-3px); border-color: rgba(127,216,255,.8); box-shadow: 0 14px 40px rgba(10,22,40,.1), 0 0 0 1px rgba(127,216,255,.6); }
+.sponsor-logo img { width: 100%; max-width: 440px; height: auto; }
+.sponsor-tagline {
+  font-family: var(--font-head); font-weight: 600; font-size: 1.15rem; color: var(--navy);
+  border-left: 3px solid var(--ice); padding: 4px 0 4px 14px; margin: 18px 0;
+}
+
+/* ---------- Sponsorships page: full write-up in a scrolling box ---------- */
+.essay-box {
+  max-height: 340px; overflow-y: auto; overscroll-behavior: contain;
+  background: var(--ice-white); border: var(--border-lt); border-radius: var(--radius);
+  padding: 22px 24px 8px; margin-top: 8px;
+  scrollbar-width: thin; scrollbar-color: var(--ice) transparent;
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(#000 calc(100% - 36px), transparent);
+}
+.essay-box.at-end { -webkit-mask-image: none; mask-image: none; }
+.essay-box:focus-visible { outline: 2px solid var(--ice); outline-offset: 3px; }
+.essay-box h3 { font-size: 1.1rem; margin-bottom: 10px; }
+.essay-box p { color: var(--slate); font-size: .97rem; }
+.essay-box::-webkit-scrollbar { width: 6px; }
+.essay-box::-webkit-scrollbar-thumb { background: var(--ice); border-radius: 6px; }
+.essay-hint { font-family: var(--font-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--slate); margin-top: 10px; }
+@media (max-width: 639px) { .essay-box { max-height: 300px; padding: 18px 18px 6px; } }
+.essay-wrap { margin-top: clamp(28px, 4vw, 44px); }
+.essay-wrap .essay-box { padding: 26px clamp(22px, 3vw, 36px) 10px; }
+@media (min-width: 900px) { .essay-wrap .essay-box p { font-size: 1.02rem; } }
+.sponsor-next { padding-top: 0; }
+.sponsor-next > .container:first-child { border-top: var(--border-lt); padding-top: clamp(48px, 7vw, 80px); }
+.sponsor-logo img.sponsor-logo--tall { width: auto; max-width: 100%; max-height: 210px; }

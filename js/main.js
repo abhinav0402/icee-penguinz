@@ -11,23 +11,14 @@
     { href: "about.html", label: "About" },
     { href: "robots.html", label: "Robot" },
     { href: "outreach.html", label: "Outreach" },
+    { href: "sponsors.html", label: "Sponsorships" },
     { href: "ftc.html", label: "What is FTC" },
   ];
   const current = (location.pathname.split("/").pop() || "index.html").toLowerCase();
   const cur = (href) => (href === current ? ' aria-current="page"' : "");
 
   // Penguin logo (also saved as assets/penguin.svg for the browser tab icon)
-  const LOGO = `<svg viewBox="0 0 40 40" aria-hidden="true">
-    <path d="M9 19 Q4 25 7 31 Q9 27 10.5 24 Z" fill="#0F213D" stroke="#7FD8FF" stroke-width="1.2" stroke-linejoin="round"/>
-    <path d="M31 19 Q36 25 33 31 Q31 27 29.5 24 Z" fill="#0F213D" stroke="#7FD8FF" stroke-width="1.2" stroke-linejoin="round"/>
-    <ellipse cx="20" cy="21" rx="11.5" ry="14" fill="#0F213D" stroke="#7FD8FF" stroke-width="1.6"/>
-    <ellipse cx="20" cy="25" rx="7.5" ry="9.5" fill="#FFFFFF"/>
-    <ellipse cx="20" cy="15.5" rx="7" ry="5" fill="#FFFFFF"/>
-    <circle cx="17" cy="14.8" r="1.6" fill="#0A1628"/><circle cx="23" cy="14.8" r="1.6" fill="#0A1628"/>
-    <circle cx="17.5" cy="14.3" r=".5" fill="#FFFFFF"/><circle cx="23.5" cy="14.3" r=".5" fill="#FFFFFF"/>
-    <path d="M18.2 17.6 H21.8 L20 20.2 Z" fill="#7FD8FF"/>
-    <ellipse cx="15.5" cy="35.6" rx="3.2" ry="1.4" fill="#7FD8FF"/><ellipse cx="24.5" cy="35.6" rx="3.2" ry="1.4" fill="#7FD8FF"/>
-  </svg>`;
+  const LOGO = `<img class="brand-logo" src="assets/logo-penguin.png" alt="" width="192" height="192">`;
 
   const ICONS = {
     instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
@@ -328,4 +319,17 @@ document.querySelectorAll("[data-angles]").forEach((root) => {
       else if (e.key === "End") { e.preventDefault(); select(tabs[tabs.length - 1], true); }
     });
   });
+});
+
+/* ---------- Scrolling write-up boxes: fade the bottom until you reach the end ---------- */
+document.querySelectorAll(".essay-box").forEach((box) => {
+  const hint = box.parentElement.querySelector(".essay-hint");
+  const update = () => {
+    const end = box.scrollTop + box.clientHeight >= box.scrollHeight - 4;
+    box.classList.toggle("at-end", end);
+    if (hint) hint.style.visibility = end ? "hidden" : "visible";
+  };
+  box.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
+  update();
 });
