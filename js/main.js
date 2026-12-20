@@ -17,7 +17,7 @@
   const current = (location.pathname.split("/").pop() || "index.html").toLowerCase();
   const cur = (href) => (href === current ? ' aria-current="page"' : "");
 
-  // Penguin logo (also saved as assets/penguin.svg for the browser tab icon)
+  // Penguin logo (tab icons are made from the same image: assets/favicon-*.png)
   const LOGO = `<img class="brand-logo" src="assets/logo-penguin.png" alt="" width="192" height="192">`;
 
   const ICONS = {
