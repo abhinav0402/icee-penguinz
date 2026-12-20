@@ -423,6 +423,7 @@ body.no-scroll { overflow: hidden; }
 .field .error { color: #B42318; font-size: .85rem; margin-top: 6px; display: none; }
 .field.invalid input, .field.invalid textarea { border-color: #B42318; }
 .field.invalid .error { display: block; }
+.field[hidden] { display: none; }
 .form-note { font-size: .88rem; color: var(--slate); }
 .form-status { padding: 14px 16px; border-radius: 10px; background: var(--frost); color: var(--navy); font-weight: 500; display: none; }
 .form-status.show { display: block; }
@@ -739,3 +740,7 @@ a.sponsor-logo:hover, a.sponsor-logo:focus-visible { transform: translateY(-3px)
 .sponsor-next { padding-top: 0; }
 .sponsor-next > .container:first-child { border-top: var(--border-lt); padding-top: clamp(48px, 7vw, 80px); }
 .sponsor-logo img.sponsor-logo--tall { width: auto; max-width: 100%; max-height: 210px; }
+.field select[hidden], .field input[hidden] { display: none; }
+.topic-back { background: none; border: 0; padding: 8px 0 0; color: var(--slate); font: inherit; font-size: .85rem; text-decoration: underline; cursor: pointer; min-height: 32px; }
+.topic-back:hover { color: var(--navy); }
+.topic-back[hidden] { display: none; }

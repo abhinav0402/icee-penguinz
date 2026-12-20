@@ -242,6 +242,27 @@
   /* ---------- Contact form ---------- */
   const form = document.getElementById("contact-form");
   if (form) {
+    // "Other" topic: the Topic box turns into a box you can type in
+    const topicSel = document.getElementById("topic");
+    const otherInput = document.getElementById("topic-other");
+    const topicBack = document.getElementById("topic-back");
+    if (topicSel && otherInput && topicBack) {
+      const field = topicSel.closest(".field");
+      const setOther = (on) => {
+        topicSel.hidden = on; otherInput.hidden = !on; topicBack.hidden = !on;
+        otherInput.required = on;
+        if (on) { otherInput.focus(); }
+        else {
+          field.classList.remove("invalid"); otherInput.removeAttribute("aria-invalid");
+          if (topicSel.value === "other") topicSel.selectedIndex = 0;
+          topicSel.focus();
+        }
+      };
+      topicSel.addEventListener("change", () => { if (topicSel.value === "other") setOther(true); });
+      topicBack.addEventListener("click", () => setOther(false));
+      otherInput.addEventListener("input", () => { if (otherInput.value.trim()) { field.classList.remove("invalid"); otherInput.removeAttribute("aria-invalid"); } });
+      if (topicSel.value === "other") { topicSel.hidden = true; otherInput.hidden = false; topicBack.hidden = false; otherInput.required = true; }
+    }
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       let ok = true;
@@ -258,8 +279,9 @@
       // No backend: opens the visitor's email app with the message filled in.
       // To receive messages directly, connect a form service (e.g. Formspree) in form's action.
       const d = new FormData(form);
-      const body = `Name: ${d.get("name")}\nEmail: ${d.get("email")}\nTopic: ${d.get("topic")}\n\n${d.get("message")}`;
-      location.href = `mailto:${T.email}?subject=${encodeURIComponent("[Website] " + d.get("topic"))}&body=${encodeURIComponent(body)}`;
+      const topic = d.get("topic") === "other" ? String(d.get("topic_other") || "").trim() : d.get("topic");
+      const body = `Name: ${d.get("name")}\nEmail: ${d.get("email")}\nTopic: ${topic}\n\n${d.get("message")}`;
+      location.href = `mailto:${T.email}?subject=${encodeURIComponent("[Website] " + topic)}&body=${encodeURIComponent(body)}`;
       const status = document.getElementById("form-status");
       status.classList.add("show");
     });

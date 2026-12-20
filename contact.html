@@ -52,7 +52,11 @@
                 <option>Sponsorship</option>
                 <option>Outreach / event invite</option>
                 <option>Joining the team</option>
+                <option value="other">Other (type your own)</option>
               </select>
+              <input id="topic-other" name="topic_other" type="text" maxlength="80" placeholder="Type your topic" aria-label="Topic" hidden>
+              <button type="button" class="topic-back" id="topic-back" hidden>← Choose from the list instead</button>
+              <p class="error">Please type your topic.</p>
             </div>
             <div class="field">
               <label for="message">Message</label>
