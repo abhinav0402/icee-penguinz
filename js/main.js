@@ -21,9 +21,7 @@
   const LOGO = `<img class="brand-logo" src="assets/logo-penguin.png" alt="" width="192" height="192">`;
 
   const ICONS = {
-    instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
-    youtube: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>',
-    facebook: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>',
+    linkedin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>',
   };
 
   /* ---------- Header ---------- */
@@ -85,9 +83,7 @@
           <div>
             <h4>Follow</h4>
             <div class="socials">
-              <a href="${T.instagram}" aria-label="Instagram" target="_blank" rel="noopener">${ICONS.instagram}</a>
-              <a href="${T.youtube}" aria-label="YouTube" target="_blank" rel="noopener">${ICONS.youtube}</a>
-              <a href="${T.facebook}" aria-label="Facebook" target="_blank" rel="noopener">${ICONS.facebook}</a>
+              <a href="${T.linkedin}" aria-label="LinkedIn (opens in a new tab)" target="_blank" rel="noopener">${ICONS.linkedin}</a>
             </div>
           </div>
         </div>

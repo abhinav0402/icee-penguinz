@@ -11,7 +11,5 @@ window.TEAM = {
   game: "Season Game",
   tagline: "Student-built robots. Real-world engineering. Community impact.",
   email: "flliceepenguinz@gmail.com",
-  instagram: "https://instagram.com/",
-  youtube: "https://youtube.com/",
-  facebook: "https://facebook.com/",
+  linkedin: "https://www.linkedin.com/in/icee-penguinz-ab1492399/",
 };

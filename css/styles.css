@@ -66,6 +66,8 @@ p { margin: 0 0 1em; }
 .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
 .lead { font-size: clamp(1.05rem, 1.6vw, 1.2rem); color: var(--slate); }
 .section--dark .lead, .section--mid .lead { color: var(--slate-dk); }
+.lead + p { color: var(--slate); font-size: clamp(1.05rem, 1.6vw, 1.2rem); }
+.section--dark .lead + p, .section--mid .lead + p { color: var(--slate-dk); }
 
 .eyebrow {
   display: inline-block;
@@ -430,6 +432,7 @@ body.no-scroll { overflow: hidden; }
 
 .contact-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
 .contact-list li { display: flex; gap: 14px; align-items: flex-start; }
+.contact-list a { display: inline-block; padding: 10px 0; margin: -10px 0; }
 .contact-list .icon-box { margin: 0; width: 44px; height: 44px; flex: none; }
 .contact-list small { display: block; font-family: var(--font-mono); font-size: .72rem; color: var(--slate-dk); letter-spacing: .1em; text-transform: uppercase; }
 .contact-list a { color: var(--white); word-break: break-word; }
@@ -640,7 +643,7 @@ body.no-scroll { overflow: hidden; }
 }
 .xhero-title .accent { color: var(--ice); text-shadow: 0 0 34px rgba(127,216,255,.45); }
 .xhero-side {
-  font-family: var(--font-mono); font-size: .66rem; letter-spacing: .14em; text-transform: uppercase; line-height: 1.7;
+  font-family: var(--font-mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; line-height: 1.7;
   color: var(--slate-dk); border-left: 1px solid rgba(127,216,255,.55); padding: 2px 0 2px 12px; margin-top: 6px; white-space: nowrap;
 }
 .xhero-side b { color: var(--ice); font-weight: 500; }
@@ -657,7 +660,7 @@ body.no-scroll { overflow: hidden; }
 .xcard--wide .xlabel { white-space: nowrap; }
 .xnum { font-family: var(--font-head); font-weight: 300; font-size: 2.2rem; line-height: 1; color: var(--white); }
 .xnum small { font-size: .45em; color: var(--ice); margin-left: 2px; vertical-align: super; }
-.xlabel { display: block; font-family: var(--font-mono); font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; color: var(--slate-dk); margin-top: 6px; }
+.xlabel { display: block; font-family: var(--font-mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--slate-dk); margin-top: 6px; }
 .xspark { width: 120px; height: 40px; color: var(--ice); filter: drop-shadow(0 0 6px rgba(127,216,255,.7)); flex: none; }
 .xicon { width: 30px; height: 30px; color: var(--ice); margin-bottom: 10px; }
 .xicon svg { width: 100%; height: 100%; }
@@ -677,7 +680,7 @@ body.no-scroll { overflow: hidden; }
 }
 .xstage-hint {
   position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); z-index: 3;
-  font-family: var(--font-mono); font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: var(--slate-dk);
+  font-family: var(--font-mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--slate-dk);
 }
 
 .xstats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
@@ -700,7 +703,7 @@ body.no-scroll { overflow: hidden; }
   .xhero-side { display: none; }
   .xcard { padding: 12px; }
   .xnum { font-size: 1.7rem; }
-  .xlabel { font-size: .58rem; letter-spacing: .08em; }
+  .xlabel { font-size: .7rem; letter-spacing: .04em; line-height: 1.3; }
   .xicon { width: 24px; height: 24px; margin-bottom: 6px; }
   .xstage { max-width: 420px; }
 }
